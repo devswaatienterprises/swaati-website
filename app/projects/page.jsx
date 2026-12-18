@@ -1,51 +1,44 @@
-import Link from 'next/link';
 import ProjectShowcase from '@/components/ProjectShowcase';
 
 export const metadata = {
   title: 'Selected Projects - Swaati Enterprises',
   description:
     'Explore completed construction chemical and engineering projects supplied and supported by Swaati Enterprises across Pune and Western Maharashtra.',
+  alternates: {
+    canonical: '/projects/',
+  },
+  openGraph: {
+    title: 'Selected Projects - Swaati Enterprises',
+    description:
+      'Explore completed construction chemical and engineering projects supplied and supported by Swaati Enterprises across Pune and Western Maharashtra.',
+    url: '/projects/',
+  },
 };
 
 export default function ProjectsPage() {
   return (
     <>
-      {/* Projects Page Header */}
-      <section className="hero-gradient py-12 sm:py-20 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
-        </div>
-
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative">
-          <div className="flex items-center gap-2 text-royal-300 text-sm mb-4">
-            <Link href="/" className="hover:text-white transition-colors">
-              Home
-            </Link>
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
-            </svg>
-            <span className="text-white">Projects</span>
+      {/* Main Project Showcase Section */}
+      <section className="pt-7 pb-10 sm:pt-10 sm:pb-16 lg:pt-12 lg:pb-20 bg-slate-50 min-h-screen">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          {/* Compact Editorial Introduction */}
+          <div className="text-center max-w-3xl mx-auto mb-7 sm:mb-12">
+            <h1 className="text-2xl sm:text-4xl lg:text-[40px] font-bold text-royal-900 tracking-tight leading-[1.18]">
+              Real Applications.{' '}
+              <span className="text-royal-600">Proven Performance.</span>
+            </h1>
+            <p className="text-sm sm:text-base text-slate-600 mt-3 max-w-2xl mx-auto leading-relaxed">
+              A showcase of construction projects where reliable products and technical expertise come together.
+            </p>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3 sm:mb-4">
-            Our Project Portfolio
-          </h1>
-
-          <p className="text-base sm:text-xl text-royal-200 max-w-3xl">
-            Discover some of the projects where our construction chemical solutions have helped deliver durable, high-performance results across infrastructure, industrial and commercial developments.
-          </p>
-        </div>
-      </section>
-
-      {/* Main Project Showcase Section */}
-      <section className="py-12 sm:py-16 lg:py-24 bg-slate-50 min-h-screen">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <h2 className="sr-only">Featured Project Galleries</h2>
           <ProjectShowcase />
         </div>
       </section>
 
       {/* Technical Consultation CTA */}
-      <section className="py-12 sm:py-16 bg-white">
+      <section className="py-10 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="bg-gradient-to-r from-royal-700 to-royal-900 rounded-2xl p-6 sm:p-10 lg:p-12 text-center">
             <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-3 sm:mb-4">

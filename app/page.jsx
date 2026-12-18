@@ -5,28 +5,36 @@ import { getAllPartners } from '@/lib/productsData';
 export const metadata = {
   title: 'Swaati Enterprises - Construction Chemical & Engineering Solutions',
   description: 'Trusted partner for Waterproofing Systems, Concrete Admixtures, Epoxy Flooring, Structural Repair and Industrial Solutions.',
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    title: 'Swaati Enterprises - Construction Chemical & Engineering Solutions',
+    description: 'Trusted partner for Waterproofing Systems, Concrete Admixtures, Epoxy Flooring, Structural Repair and Industrial Solutions.',
+    url: '/',
+  },
 };
 
 const partnerLogoScaleMap = {
-  'fosroc': 'scale-105',
-  'dr-fixit': 'scale-110',
-  'sika': 'scale-110',
-  'penetron': 'scale-120',
-  'stp-ltd': 'scale-125',
-  'cico': 'scale-125',
-  'mc-bauchemie': 'scale-130',
-  'apcotex-industries': 'scale-145',
-  'kemper': 'scale-130',
-  'myk-arment': 'scale-135',
-  'constro-link': 'scale-135',
-  'non-woven-geotextiles': 'scale-130',
-  'reliance-recron-fiber': 'scale-145',
-  'sunanda': 'scale-130',
-  'kwickfix-industries-pvt-ltd': 'scale-130',
-  'kangaroo-and-maris-polymers': 'scale-130',
-  'alfashield-polymers': 'scale-130',
-  'sp-concare': 'scale-130',
-  'kerapoxy': 'scale-130',
+  'fosroc': 'scale-100',
+  'dr-fixit': 'scale-105',
+  'sika': 'scale-105',
+  'penetron': 'scale-110',
+  'stp-ltd': 'scale-110',
+  'cico': 'scale-110',
+  'mc-bauchemie': 'scale-110',
+  'apcotex-industries': 'scale-115',
+  'kemper': 'scale-115',
+  'myk-arment': 'scale-115',
+  'constro-link': 'scale-115',
+  'non-woven-geotextiles': 'scale-110',
+  'reliance-recron-fiber': 'scale-115',
+  'sunanda': 'scale-110',
+  'kwickfix-industries-pvt-ltd': 'scale-110',
+  'kangaroo-and-maris-polymers': 'scale-110',
+  'alfashield-polymers': 'scale-110',
+  'sp-concare': 'scale-110',
+  'kerapoxy': 'scale-100',
 };
 
 export default function HomePage() {
@@ -155,28 +163,28 @@ export default function HomePage() {
           <img
             src="/images/swaati-enterprises-hero-img.webp"
             alt="Swaati Enterprises Hero"
-            className="w-full h-full object-cover object-[78%_center] sm:object-[82%_center] lg:object-[88%_center]"
+            className="w-full h-full object-cover object-[78%_center] sm:object-[82%_center] lg:object-[88%_42%] 2xl:object-[88%_34%]"
           />
           {/* Subtle blue gradient overlay on text side for crisp legibility while keeping building bright */}
           <div className="absolute inset-0 bg-gradient-to-r from-[#070d2b]/95 via-[#070d2b]/75 sm:via-[#070d2b]/55 lg:via-[#070d2b]/35 to-transparent pointer-events-none" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#070d2b]/90 via-transparent to-[#070d2b]/30 pointer-events-none lg:hidden" />
         </div>
 
-        {/* Main Hero Content Area - Exactly ~60px top padding below header */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 w-full relative z-10 pt-[55px] sm:pt-[60px] lg:pt-[60px] pb-6 sm:pb-9 lg:pb-10">
-          <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-
+        {/* Main Hero Content Area */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 w-full relative z-10 pt-7 sm:pt-10 lg:pt-[60px] pb-7 sm:pb-9 lg:pb-10 2xl:min-h-[450px] 2xl:flex 2xl:items-center 2xl:py-16">
+          <div className="grid lg:grid-cols-12 gap-5 sm:gap-6 lg:gap-12 items-center">
+            
             {/* Left-side Hero Content - Refined, airy typography ~15-20% smaller */}
             <div className="lg:col-span-7 flex flex-col justify-center animate-fade-in text-left">
               {/* Small Eyebrow */}
-              <div className="mb-2.5 sm:mb-3">
-                <span className="inline-block text-[10px] sm:text-[11px] font-semibold tracking-[0.18em] uppercase text-royal-200">
+              <div className="mb-2 sm:mb-3">
+                <span className="inline-block text-[9.5px] min-[375px]:text-[10.5px] sm:text-[11px] font-semibold tracking-[0.13em] sm:tracking-[0.18em] uppercase text-royal-200 leading-snug">
                   CONSTRUCTION CHEMICALS &amp; ENGINEERING SOLUTIONS
                 </span>
               </div>
 
-              {/* Main Heading - Reduced font size by 15-20% and font weight to font-bold */}
-              <h1 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-white leading-[1.18] tracking-tight mb-3.5 sm:mb-4" id="hero-headline">
+              {/* Main Heading */}
+              <h1 className="text-[26px] min-[375px]:text-[28px] sm:text-4xl lg:text-5xl font-bold text-white leading-[1.16] tracking-tight mb-3 sm:mb-4" id="hero-headline">
                 Trusted brands<br />for stronger builds.
               </h1>
 
@@ -187,12 +195,12 @@ export default function HomePage() {
             </div>
 
             {/* Right-side 2x2 Statistics Grid - Visually balanced with smaller left content */}
-            <div className="lg:col-span-5 animate-fade-in delay-100 w-full mt-4 lg:mt-0">
-              <div className="grid grid-cols-2 gap-3.5 sm:gap-4 lg:gap-5 w-full">
+            <div className="lg:col-span-5 animate-fade-in delay-100 w-full mt-1 lg:mt-0">
+              <div className="grid grid-cols-2 auto-rows-fr gap-2.5 sm:gap-4 lg:gap-5 w-full">
                 {/* Stat Card 1 */}
-                <div className="bg-[#070d2b]/65 hover:bg-[#070d2b]/80 backdrop-blur-md border border-white/15 hover:border-royal-400/40 rounded-2xl p-3.5 sm:p-5 transition-all duration-300 flex flex-col justify-center min-h-[100px] sm:min-h-[118px] group">
+                <div className="bg-[#070d2b]/65 hover:bg-[#070d2b]/80 backdrop-blur-md border border-white/15 hover:border-royal-400/40 rounded-xl sm:rounded-2xl p-3.5 sm:p-4 lg:p-5 transition-all duration-300 flex flex-col justify-center min-h-[84px] sm:min-h-[96px] lg:min-h-[118px] h-full group">
                   <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight leading-none mb-1.5 sm:mb-2 group-hover:scale-105 transition-transform origin-left">
-                    240+
+                    165+
                   </div>
                   <div className="text-xs sm:text-sm text-royal-200 font-medium leading-snug">
                     Products
@@ -200,27 +208,27 @@ export default function HomePage() {
                 </div>
 
                 {/* Stat Card 2 */}
-                <div className="bg-[#070d2b]/65 hover:bg-[#070d2b]/80 backdrop-blur-md border border-white/15 hover:border-royal-400/40 rounded-2xl p-3.5 sm:p-5 transition-all duration-300 flex flex-col justify-center min-h-[100px] sm:min-h-[118px] group">
+                <div className="bg-[#070d2b]/65 hover:bg-[#070d2b]/80 backdrop-blur-md border border-white/15 hover:border-royal-400/40 rounded-xl sm:rounded-2xl p-3.5 sm:p-4 lg:p-5 transition-all duration-300 flex flex-col justify-center min-h-[84px] sm:min-h-[96px] lg:min-h-[118px] h-full group">
                   <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight leading-none mb-1.5 sm:mb-2 group-hover:scale-105 transition-transform origin-left">
-                    6500+
+                    6,500+
                   </div>
                   <div className="text-xs sm:text-sm text-royal-200 font-medium leading-snug">
-                    Satisfied Clients
+                    Projects Completed
                   </div>
                 </div>
 
                 {/* Stat Card 3 */}
-                <div className="bg-[#070d2b]/65 hover:bg-[#070d2b]/80 backdrop-blur-md border border-white/15 hover:border-royal-400/40 rounded-2xl p-3.5 sm:p-5 transition-all duration-300 flex flex-col justify-center min-h-[100px] sm:min-h-[118px] group">
+                <div className="bg-[#070d2b]/65 hover:bg-[#070d2b]/80 backdrop-blur-md border border-white/15 hover:border-royal-400/40 rounded-xl sm:rounded-2xl p-3.5 sm:p-4 lg:p-5 transition-all duration-300 flex flex-col justify-center min-h-[84px] sm:min-h-[96px] lg:min-h-[118px] h-full group">
                   <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight leading-none mb-1.5 sm:mb-2 group-hover:scale-105 transition-transform origin-left">
                     20+
                   </div>
                   <div className="text-xs sm:text-sm text-royal-200 font-medium leading-snug">
-                    Years Experience
+                    Years of Experience
                   </div>
                 </div>
 
                 {/* Stat Card 4 */}
-                <div className="bg-[#070d2b]/65 hover:bg-[#070d2b]/80 backdrop-blur-md border border-white/15 hover:border-royal-400/40 rounded-2xl p-3.5 sm:p-5 transition-all duration-300 flex flex-col justify-center min-h-[100px] sm:min-h-[118px] group">
+                <div className="bg-[#070d2b]/65 hover:bg-[#070d2b]/80 backdrop-blur-md border border-white/15 hover:border-royal-400/40 rounded-xl sm:rounded-2xl p-3.5 sm:p-4 lg:p-5 transition-all duration-300 flex flex-col justify-center min-h-[84px] sm:min-h-[96px] lg:min-h-[118px] h-full group">
                   <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight leading-none mb-1.5 sm:mb-2 group-hover:scale-105 transition-transform origin-left">
                     15+
                   </div>
@@ -236,9 +244,9 @@ export default function HomePage() {
       </section>
 
       {/* Full-Width Light Manufacturer Network Section - Directly Below Hero */}
-      <section className="w-full bg-[#f8fafc] border-y border-slate-200/80 py-7 sm:py-9 overflow-hidden relative">
+      <section className="w-full bg-[#f8fafc] border-y border-slate-200/80 py-6 sm:py-9 overflow-hidden relative">
         {/* Section Header: Centered title with horizontal divider lines */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 mb-5 sm:mb-6">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 mb-4 sm:mb-6">
           <div className="flex items-center justify-center gap-4 sm:gap-6">
             <div className="h-[1px] bg-slate-300/80 flex-1 max-w-[100px] sm:max-w-[220px]" />
             <span className="text-[11px] sm:text-xs font-bold tracking-widest text-slate-500 uppercase whitespace-nowrap">
@@ -255,19 +263,21 @@ export default function HomePage() {
           <div className="absolute right-0 top-0 bottom-0 w-12 sm:w-20 bg-gradient-to-l from-[#f8fafc] to-transparent z-10 pointer-events-none" />
 
           {/* Marquee Track */}
-          <div className="animate-marquee-left flex items-center gap-4 sm:gap-6 lg:gap-7 min-w-full">
+          <div className="animate-marquee-left shrink-0 flex items-center gap-4 sm:gap-6 lg:gap-7 pr-4 sm:pr-6 lg:pr-7 min-w-full">
             {/* Sequence Copy 1 */}
             {partnerList.map((partner, index) => (
               <Link
                 key={`hero-partner-1-${partner.slug}-${index}`}
                 href={`/partners/${partner.slug}`}
-                className="bg-white hover:bg-slate-50 border border-slate-200/80 hover:border-slate-300 rounded-xl px-4 sm:px-5 py-2.5 flex items-center justify-center shrink-0 h-[52px] sm:h-[62px] lg:h-[70px] w-auto transition-all duration-300 hover:scale-105 shadow-sm hover:shadow"
+                className="bg-white hover:bg-slate-50 border border-slate-200/80 hover:border-slate-300 rounded-xl px-3 sm:px-4 py-2 flex items-center justify-center shrink-0 h-[54px] sm:h-[64px] lg:h-[70px] w-[124px] sm:w-[152px] transition-all duration-300 hover:scale-105 shadow-sm hover:shadow overflow-hidden"
                 title={partner.name}
               >
                 <img
                   src={partner.image}
                   alt={`${partner.name} logo`}
-                  className={`max-h-[38px] sm:max-h-[48px] lg:max-h-[54px] w-auto max-w-[130px] sm:max-w-[165px] object-contain opacity-100 filter-none transition-transform ${partnerLogoScaleMap[partner.slug] || 'scale-105'}`}
+                  loading="lazy"
+                  decoding="async"
+                  className={`max-h-[34px] sm:max-h-[42px] lg:max-h-[46px] w-auto max-w-full object-contain opacity-100 filter-none transition-transform ${partnerLogoScaleMap[partner.slug] || 'scale-100'}`}
                 />
               </Link>
             ))}
@@ -277,13 +287,15 @@ export default function HomePage() {
               <Link
                 key={`hero-partner-2-${partner.slug}-${index}`}
                 href={`/partners/${partner.slug}`}
-                className="bg-white hover:bg-slate-50 border border-slate-200/80 hover:border-slate-300 rounded-xl px-4 sm:px-5 py-2.5 flex items-center justify-center shrink-0 h-[52px] sm:h-[62px] lg:h-[70px] w-auto transition-all duration-300 hover:scale-105 shadow-sm hover:shadow"
+                className="bg-white hover:bg-slate-50 border border-slate-200/80 hover:border-slate-300 rounded-xl px-3 sm:px-4 py-2 flex items-center justify-center shrink-0 h-[54px] sm:h-[64px] lg:h-[70px] w-[124px] sm:w-[152px] transition-all duration-300 hover:scale-105 shadow-sm hover:shadow overflow-hidden"
                 title={partner.name}
               >
                 <img
                   src={partner.image}
                   alt={`${partner.name} logo`}
-                  className={`max-h-[38px] sm:max-h-[48px] lg:max-h-[54px] w-auto max-w-[130px] sm:max-w-[165px] object-contain opacity-100 filter-none transition-transform ${partnerLogoScaleMap[partner.slug] || 'scale-105'}`}
+                  loading="lazy"
+                  decoding="async"
+                  className={`max-h-[34px] sm:max-h-[42px] lg:max-h-[46px] w-auto max-w-full object-contain opacity-100 filter-none transition-transform ${partnerLogoScaleMap[partner.slug] || 'scale-100'}`}
                 />
               </Link>
             ))}
@@ -292,14 +304,14 @@ export default function HomePage() {
       </section>
 
       {/* Product Search & Quick Finder Section */}
-      <section className="py-12 bg-white relative z-20">
-        <div className="max-w-4xl mx-auto px-6">
-          <div className="bg-slate-50 border border-slate-200 rounded-2xl p-8 lg:p-10 shadow-sm text-center">
-            <h2 className="text-2xl lg:text-3xl font-bold text-slate-800 mb-3">
+      <section className="py-8 sm:py-12 bg-white relative z-20">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6">
+          <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-8 lg:p-10 shadow-sm text-center">
+            <h2 className="text-xl min-[375px]:text-2xl lg:text-3xl font-bold text-slate-800 mb-2.5 sm:mb-3">
               Find the Right Product
             </h2>
-            <p className="text-slate-600 text-base sm:text-[1.05rem] max-w-[460px] mx-auto mb-6 leading-relaxed">
-              Search across 240+ construction chemicals, waterproofing solutions, grouts, and partner brands.
+            <p className="text-slate-600 text-sm sm:text-[1.05rem] max-w-[460px] mx-auto mb-5 sm:mb-6 leading-relaxed">
+              Search across 165+ construction chemicals, waterproofing solutions, grouts, and partner brands.
             </p>
 
             {/* Prominent Search Bar with Manufacturer & Category Filters */}
@@ -312,44 +324,44 @@ export default function HomePage() {
             </div>
 
             {/* Quick Explore Tags & Direct Link */}
-            <div className="flex flex-wrap items-center justify-center gap-2 pt-3 text-xs">
-              <span className="text-slate-400 font-medium">Quick categories:</span>
+            <div className="flex flex-wrap items-center justify-center gap-2 pt-2 sm:pt-3 text-xs">
+              <span className="w-full sm:w-auto text-slate-400 font-medium mb-0.5 sm:mb-0">Quick categories:</span>
               <Link
                 href="/products?category=Waterproofing"
-                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-1.5 rounded-lg border border-slate-200 font-medium transition-colors"
+                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-2 rounded-lg border border-slate-200 font-medium transition-colors"
               >
                 Waterproofing
               </Link>
               <Link
                 href="/products?company=Penetron"
-                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-1.5 rounded-lg border border-slate-200 font-medium transition-colors"
+                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-2 rounded-lg border border-slate-200 font-medium transition-colors"
               >
                 Penetron
               </Link>
               <Link
                 href="/products?company=Fosroc"
-                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-1.5 rounded-lg border border-slate-200 font-medium transition-colors"
+                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-2 rounded-lg border border-slate-200 font-medium transition-colors"
               >
                 Fosroc
               </Link>
               <Link
                 href="/products?category=Structural%20Repair"
-                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-1.5 rounded-lg border border-slate-200 font-medium transition-colors"
+                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-2 rounded-lg border border-slate-200 font-medium transition-colors"
               >
                 Structural Repair
               </Link>
               <Link
                 href="/products?category=Grouts"
-                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-1.5 rounded-lg border border-slate-200 font-medium transition-colors"
+                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-2 rounded-lg border border-slate-200 font-medium transition-colors"
               >
                 Grouts
               </Link>
             </div>
 
-            <div className="mt-6 pt-6 border-t border-slate-200/60 flex items-center justify-center">
+            <div className="mt-6 pt-5 border-t border-slate-200/60 flex items-center justify-center">
               <Link
                 href="/products"
-                className="inline-flex items-center gap-2 text-royal-600 hover:text-royal-800 font-semibold text-sm transition-colors"
+                className="inline-flex items-center gap-2 text-royal-600 hover:text-royal-800 font-semibold text-sm py-2 transition-colors"
               >
                 <span>View Full Product Catalogue</span>
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -362,23 +374,23 @@ export default function HomePage() {
       </section>
 
       {/* About Preview */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
+      <section className="py-10 sm:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-16 items-center">
             <div>
-              <span className="text-royal-600 font-semibold text-sm tracking-wider uppercase">
+              <span className="text-royal-600 font-semibold text-xs sm:text-sm tracking-wider uppercase">
                 About Swaati Enterprises
               </span>
-              <h2 className="text-3xl lg:text-4xl font-bold text-slate-800 mt-3 mb-6">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-800 mt-2.5 sm:mt-3 mb-4 sm:mb-6 leading-snug">
                 Practical Solutions for Real Construction Challenges
               </h2>
-              <p className="text-slate-600 leading-relaxed mb-6 max-w-[525px]">
+              <p className="text-slate-600 leading-relaxed text-sm sm:text-base mb-4 sm:mb-6 max-w-[525px]">
                 Swaati Enterprises provides construction chemicals and engineering solutions trusted by contractors, builders and industrial clients. Our products are designed to solve everyday site challenges like water leakage, concrete durability, surface protection and structural repair.
               </p>
-              <p className="text-slate-600 leading-relaxed mb-8 max-w-[525px]">
+              <p className="text-slate-600 leading-relaxed text-sm sm:text-base mb-6 sm:mb-8 max-w-[525px]">
                 With strong industry experience and a reliable supply network, we help projects run smoothly by providing the right materials at the right time. Our team also supports clients with technical guidance so products are used correctly and deliver long-term performance.
               </p>
-              <div className="grid grid-cols-2 gap-6 mb-8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mb-6 sm:mb-8">
                 <div className="flex items-start gap-3">
                   <div className="w-10 h-10 bg-royal-100 rounded-lg flex items-center justify-center flex-shrink-0">
                     <svg className="w-5 h-5 text-royal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -386,7 +398,7 @@ export default function HomePage() {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-slate-800">Quality Assured</h4>
+                    <h3 className="font-semibold text-slate-800">Quality Assured</h3>
                     <p className="text-sm text-slate-500">Trusted Manufacturers</p>
                   </div>
                 </div>
@@ -397,12 +409,12 @@ export default function HomePage() {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-slate-800">Fast &amp; Reliable Supply</h4>
+                    <h3 className="font-semibold text-slate-800">Fast &amp; Reliable Supply</h3>
                     <p className="text-sm text-slate-500">Quick Product Availability</p>
                   </div>
                 </div>
               </div>
-              <Link href="/about" className="btn-primary inline-flex items-center gap-2 text-white px-6 py-3 rounded-lg font-semibold">
+              <Link href="/about" className="btn-primary inline-flex items-center justify-center gap-2 text-white px-6 py-3 rounded-lg font-semibold text-sm sm:text-base w-full sm:w-auto">
                 Learn More About Us
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -414,12 +426,14 @@ export default function HomePage() {
                 <img
                   src="/images/homepage-about-section-image.webp"
                   alt="Swaati Enterprises Construction Solutions"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
               </div>
-              <div className="absolute bottom-2 left-2 sm:-bottom-6 sm:-left-6 bg-royal-600 text-white p-4 sm:p-6 rounded-xl shadow-xl">
-                <div className="text-2xl sm:text-3xl font-bold">20+</div>
-                <div className="text-royal-200 text-xs sm:text-sm">Years of Excellence</div>
+              <div className="absolute bottom-2.5 left-2.5 sm:bottom-4 sm:left-4 lg:-bottom-6 lg:-left-6 bg-royal-600 text-white px-3.5 py-3 sm:p-5 lg:p-6 rounded-xl shadow-xl">
+                <div className="text-xl sm:text-3xl font-bold leading-none mb-1">20+</div>
+                <div className="text-royal-200 text-[11px] sm:text-sm">Years of Experience</div>
               </div>
             </div>
           </div>
@@ -427,32 +441,34 @@ export default function HomePage() {
       </section>
 
       {/* Solutions Section */}
-      <section className="py-20 bg-slate-50 geometric-pattern">
+      <section className="py-10 sm:py-20 bg-slate-50 geometric-pattern">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="text-center mb-16">
-            <span className="text-royal-600 font-semibold text-sm tracking-wider uppercase">Our Solutions</span>
-            <h2 className="text-3xl lg:text-4xl font-bold text-slate-800 mt-3 mb-4">
+          <div className="text-center mb-8 sm:mb-16">
+            <span className="text-royal-600 font-semibold text-xs sm:text-sm tracking-wider uppercase">Our Solutions</span>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-800 mt-2.5 sm:mt-3 mb-3 sm:mb-4 leading-snug">
               Construction Chemical Solutions for Every Stage of Building
             </h2>
-            <p className="text-slate-600 max-w-2xl mx-auto">
+            <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
               From foundation protection to industrial flooring, we provide materials that improve the strength, durability and lifespan of structures.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
             {solutions.map((solution, idx) => (
               <Link
                 key={idx}
                 href={solution.link}
-                className="card-hover bg-white rounded-xl p-8 border border-slate-200 group"
+                className="card-hover bg-white rounded-xl p-5 sm:p-8 border border-slate-200 group flex flex-col"
               >
-                <div className="w-14 h-14 bg-royal-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-royal-600 transition-colors">
-                  <svg className="w-7 h-7 text-royal-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    {solution.icon}
-                  </svg>
+                <div className="flex items-center gap-3.5 sm:block mb-3 sm:mb-0">
+                  <div className="w-11 h-11 sm:w-14 sm:h-14 bg-royal-100 rounded-xl flex items-center justify-center flex-shrink-0 sm:mb-6 group-hover:bg-royal-600 transition-colors">
+                    <svg className="w-5 h-5 sm:w-7 sm:h-7 text-royal-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      {solution.icon}
+                    </svg>
+                  </div>
+                  <h3 className="text-lg sm:text-xl font-bold text-slate-800 sm:mb-3 leading-snug">{solution.name}</h3>
                 </div>
-                <h3 className="text-xl font-bold text-slate-800 mb-3">{solution.name}</h3>
-                <p className="text-slate-600 text-sm leading-relaxed mb-4">{solution.desc}</p>
-                <span className="inline-flex items-center gap-2 text-royal-600 font-semibold text-sm group-hover:gap-3 transition-all">
+                <p className="text-slate-600 text-sm leading-relaxed mb-3.5 sm:mb-4">{solution.desc}</p>
+                <span className="inline-flex items-center gap-2 text-royal-600 font-semibold text-sm mt-auto group-hover:gap-3 transition-all">
                   View Products
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -465,44 +481,44 @@ export default function HomePage() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-20 bg-white">
+      <section className="py-10 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-16 items-center">
             <div>
-              <span className="text-royal-600 font-semibold text-sm tracking-wider uppercase">Why Choose Us</span>
-              <h2 className="text-3xl lg:text-4xl font-bold text-slate-800 mt-3 mb-8">
+              <span className="text-royal-600 font-semibold text-xs sm:text-sm tracking-wider uppercase">Why Choose Us</span>
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-800 mt-2.5 sm:mt-3 mb-5 sm:mb-8 leading-snug">
                 A Reliable Partner for Builders and Contractors
               </h2>
-              <div className="space-y-6">
+              <div className="space-y-4 sm:space-y-6">
                 {whyChooseUs.map((item, i) => (
-                  <div key={i} className="flex gap-4">
-                    <div className="w-12 h-12 bg-royal-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <span className="text-royal-600 font-bold">{String(i + 1).padStart(2, '0')}</span>
+                  <div key={i} className="flex gap-3.5 sm:gap-4">
+                    <div className="w-10 h-10 sm:w-12 sm:h-12 bg-royal-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <span className="text-royal-600 font-bold text-sm sm:text-base">{String(i + 1).padStart(2, '0')}</span>
                     </div>
                     <div>
-                      <h4 className="font-semibold text-slate-800 mb-1">{item.title}</h4>
-                      <p className="text-slate-600 text-sm">{item.desc}</p>
+                      <h3 className="font-semibold text-slate-800 mb-0.5 sm:mb-1 text-sm sm:text-base">{item.title}</h3>
+                      <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">{item.desc}</p>
                     </div>
                   </div>
                 ))}
               </div>
             </div>
-            <div className="grid grid-cols-2 gap-3 sm:gap-6">
-              <div className="bg-royal-600 text-white p-4 sm:p-8 rounded-xl">
+            <div className="grid grid-cols-2 auto-rows-fr gap-3 sm:gap-6">
+              <div className="bg-royal-600 text-white p-4 sm:p-8 rounded-xl flex flex-col justify-center">
                 <div className="text-2xl sm:text-4xl font-bold mb-1 sm:mb-2">20+</div>
-                <div className="text-royal-200 text-xs sm:text-base">Years Experience</div>
+                <div className="text-royal-200 text-xs sm:text-base">Years of Experience</div>
               </div>
-              <div className="bg-slate-100 p-4 sm:p-8 rounded-xl">
-                <div className="text-2xl sm:text-4xl font-bold text-royal-600 mb-1 sm:mb-2">6500+</div>
-                <div className="text-slate-600 text-xs sm:text-base">Satisfied Clients</div>
+              <div className="bg-slate-100 p-4 sm:p-8 rounded-xl flex flex-col justify-center">
+                <div className="text-2xl sm:text-4xl font-bold text-royal-600 mb-1 sm:mb-2">6,500+</div>
+                <div className="text-slate-600 text-xs sm:text-base">Projects Completed</div>
               </div>
-              <div className="bg-slate-100 p-4 sm:p-8 rounded-xl">
+              <div className="bg-slate-100 p-4 sm:p-8 rounded-xl flex flex-col justify-center">
                 <div className="text-2xl sm:text-4xl font-bold text-royal-600 mb-1 sm:mb-2">15+</div>
                 <div className="text-slate-600 text-xs sm:text-base">Renowned Manufacturers</div>
               </div>
-              <div className="bg-royal-600 text-white p-4 sm:p-8 rounded-xl">
-                <div className="text-2xl sm:text-4xl font-bold mb-1 sm:mb-2">50+</div>
-                <div className="text-royal-200 text-xs sm:text-base">Project Completed</div>
+              <div className="bg-royal-600 text-white p-4 sm:p-8 rounded-xl flex flex-col justify-center">
+                <div className="text-2xl sm:text-4xl font-bold mb-1 sm:mb-2">165+</div>
+                <div className="text-royal-200 text-xs sm:text-base">Products</div>
               </div>
             </div>
           </div>
@@ -510,17 +526,17 @@ export default function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-r from-royal-700 to-royal-900">
+      <section className="py-12 sm:py-16 bg-gradient-to-r from-royal-700 to-royal-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-8">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-6 sm:gap-8">
             <div className="text-center lg:text-left">
-              <h2 className="text-2xl lg:text-3xl font-bold text-white mb-2">Need Help Choosing the Right Product?</h2>
-              <p className="text-royal-200">Our technical team can help you select the best solution for your project requirements.</p>
+              <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-2">Need Help Choosing the Right Product?</h2>
+              <p className="text-royal-200 text-sm sm:text-base max-w-xl mx-auto lg:mx-0">Our technical team can help you select the best solution for your project requirements.</p>
             </div>
             <div className="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 w-full sm:w-auto">
               <a
                 href="tel:+919370011133"
-                className="bg-white text-royal-700 px-6 sm:px-8 py-3.5 sm:py-4 rounded-lg font-semibold hover:bg-royal-50 transition-all flex items-center justify-center gap-2 w-full sm:w-auto text-center"
+                className="bg-white text-royal-700 px-6 sm:px-8 py-3.5 sm:py-4 rounded-lg font-semibold text-sm sm:text-base hover:bg-royal-50 transition-all flex items-center justify-center gap-2 w-full sm:w-auto text-center"
               >
                 <svg width="20" height="20" className="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
@@ -531,7 +547,7 @@ export default function HomePage() {
                 href="https://wa.me/919371755337?text=Hello%20Swaati%20Enterprises%2C%20I%20would%20like%20to%20get%20a%20quote."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="border-2 border-white text-white px-6 sm:px-8 py-3.5 sm:py-4 rounded-lg font-semibold hover:bg-white hover:text-royal-700 transition-all flex items-center justify-center gap-2 w-full sm:w-auto text-center"
+                className="border-2 border-white text-white px-6 sm:px-8 py-3.5 sm:py-4 rounded-lg font-semibold text-sm sm:text-base hover:bg-white hover:text-royal-700 transition-all flex items-center justify-center gap-2 w-full sm:w-auto text-center"
               >
                 <svg width="20" height="20" className="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />

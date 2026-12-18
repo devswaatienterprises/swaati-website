@@ -169,7 +169,11 @@ export default function ProductSearch({
             </svg>
           </div>
 
+          <label htmlFor="product-search-input" className="sr-only">
+            Search products, brands, or applications
+          </label>
           <input
+            id="product-search-input"
             ref={inputRef}
             type="text"
             value={query}
@@ -181,6 +185,9 @@ export default function ProductSearch({
               }
             }}
             placeholder={placeholder}
+            aria-label={placeholder}
+            aria-expanded={showDirectResults && isOpen}
+            aria-controls={showDirectResults ? 'product-search-listbox' : undefined}
             autoFocus={autoFocus}
             className="w-full pl-12 pr-12 py-3.5 bg-white border-2 border-slate-200 rounded-xl text-slate-800 placeholder-slate-400 focus:border-royal-600 focus:ring-2 focus:ring-royal-100 text-base shadow-sm transition-all"
           />
@@ -208,6 +215,7 @@ export default function ProductSearch({
             {/* Manufacturer Dropdown */}
             <div className="w-full sm:w-1/2">
               <select
+                aria-label="Filter by manufacturer"
                 value={selectedCompany}
                 onChange={(e) => setSelectedCompany(e.target.value)}
                 className="w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:border-royal-600 focus:ring-1 focus:ring-royal-600 shadow-sm transition-all cursor-pointer"
@@ -224,6 +232,7 @@ export default function ProductSearch({
             {/* Category Dropdown */}
             <div className="w-full sm:w-1/2">
               <select
+                aria-label="Filter by category"
                 value={selectedCategory}
                 onChange={(e) => setSelectedCategory(e.target.value)}
                 className="w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:border-royal-600 focus:ring-1 focus:ring-royal-600 shadow-sm transition-all cursor-pointer"
@@ -253,12 +262,17 @@ export default function ProductSearch({
 
       {/* Autocomplete / Instant Search Results Dropdown */}
       {showDirectResults && isOpen && (
-        <div className="absolute left-0 right-0 top-full mt-2 bg-white rounded-xl shadow-2xl border border-slate-200 py-2 z-50 max-h-96 overflow-y-auto animate-fade-in text-left">
+        <div
+          id="product-search-listbox"
+          role="listbox"
+          aria-label="Matching products"
+          className="absolute left-0 right-0 top-full mt-2 bg-white rounded-xl shadow-2xl border border-slate-200 py-2 z-50 max-h-[50vh] sm:max-h-96 overflow-y-auto animate-fade-in text-left"
+        >
           {suggestions.length > 0 ? (
             <>
               <div className="px-4 py-1.5 text-[11px] font-bold text-slate-400 uppercase tracking-wider flex items-center justify-between">
                 <span>Matching Products ({suggestions.length})</span>
-                <span className="text-[10px] lowercase font-normal text-slate-400">Click to view product</span>
+                <span className="text-[10px] lowercase font-normal text-slate-400">Select to view product</span>
               </div>
 
               <div className="divide-y divide-slate-100">
@@ -268,11 +282,14 @@ export default function ProductSearch({
                   const detailTags = splitTags(product.subcategory);
 
                   return (
-                    <div
+                    <button
+                      type="button"
+                      role="option"
+                      aria-selected={isSelected}
                       key={product.id}
                       onClick={() => handleSelect(product)}
                       onMouseEnter={() => setSelectedIndex(index)}
-                      className={`px-4 py-3 cursor-pointer transition-colors ${
+                      className={`w-full text-left px-4 py-3 cursor-pointer transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-royal-600 ${
                         isSelected ? 'bg-royal-50 text-royal-900' : 'hover:bg-slate-50 text-slate-800'
                       }`}
                     >
@@ -302,16 +319,19 @@ export default function ProductSearch({
                           </>
                         )}
                       </div>
-                    </div>
+                    </button>
                   );
                 })}
               </div>
 
               {/* View All in Catalogue row */}
-              <div
+              <button
+                type="button"
+                role="option"
+                aria-selected={selectedIndex === suggestions.length}
                 onClick={navigateToProducts}
                 onMouseEnter={() => setSelectedIndex(suggestions.length)}
-                className={`border-t border-slate-100 px-4 py-3 cursor-pointer text-sm font-semibold flex items-center justify-between transition-colors ${
+                className={`w-full text-left border-t border-slate-100 px-4 py-3 cursor-pointer text-sm font-semibold flex items-center justify-between transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-royal-600 ${
                   selectedIndex === suggestions.length
                     ? 'bg-royal-50 text-royal-700'
                     : 'text-royal-600 hover:bg-slate-50'
@@ -321,7 +341,7 @@ export default function ProductSearch({
                 <svg width="16" height="16" className="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
-              </div>
+              </button>
             </>
           ) : (
             /* Clean Empty State Message */
@@ -335,7 +355,7 @@ export default function ProductSearch({
               <button
                 type="button"
                 onClick={handleClear}
-                className="text-xs text-royal-600 hover:text-royal-800 font-semibold underline inline-block"
+                className="text-xs text-royal-600 hover:text-royal-800 font-semibold underline inline-block py-2 px-3"
               >
                 Clear Search &amp; Filters
               </button>

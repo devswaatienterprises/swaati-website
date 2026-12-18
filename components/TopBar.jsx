@@ -18,8 +18,8 @@ export default function TopBar() {
               +91 93700 11133
             </a>
             <span className="text-royal-400">/</span>
-            <a href="tel:+919130355119" className="hover:text-royal-300 transition-colors">
-              +91 91303 55119
+            <a href="tel:+919371755337" className="hover:text-royal-300 transition-colors">
+              +91 93717 55337
             </a>
           </span>
 
@@ -33,8 +33,8 @@ export default function TopBar() {
                 d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
               />
             </svg>
-            <a href="mailto:swaatienterprises@gmail.com" className="hover:text-royal-300 transition-colors">
-              swaatienterprises@gmail.com
+            <a href="mailto:info@swaatienterprises.com" className="hover:text-royal-300 transition-colors">
+              info@swaatienterprises.com
             </a>
           </span>
         </div>

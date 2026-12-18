@@ -3,33 +3,48 @@ import Link from 'next/link';
 export const metadata = {
   title: 'About - Swaati Enterprises',
   description: 'Learn about our journey, values, and commitment to delivering quality construction chemical solutions.',
+  alternates: {
+    canonical: '/about/',
+  },
+  openGraph: {
+    title: 'About - Swaati Enterprises',
+    description: 'Learn about our journey, values, and commitment to delivering quality construction chemical solutions.',
+    url: '/about/',
+  },
 };
 
 export default function AboutPage() {
   return (
     <>
       {/* Page Header */}
-      <section className="hero-gradient py-12 sm:py-20 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+      <section className="relative w-full overflow-hidden bg-[#0c275e] text-white">
+        {/* Full-Bleed Architectural Background */}
+        <div className="absolute inset-0 z-0 pointer-events-none select-none">
+          <img
+            src="/images/SwaatiEnterprises_AboutPage_HeroBanner.webp"
+            alt="Architectural concrete archway overlooking construction site"
+            className="w-full h-full object-cover object-[84%_center] min-[375px]:object-[80%_center] md:object-[74%_center] lg:object-right"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#071b45]/95 via-[#0a2356]/80 to-[#0a2356]/25 md:from-[#0a2356]/85 md:via-[#0a2356]/40 lg:from-[#0a2356]/30 lg:via-transparent md:to-transparent" />
         </div>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative">
-          <div className="max-w-3xl">
-            <span className="text-royal-300 font-semibold text-xs sm:text-sm tracking-wider uppercase">About Us</span>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2 sm:mt-3 mb-3 sm:mb-4 leading-tight">
-              Building Reliable Construction Solutions
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 min-h-[216px] min-[375px]:min-h-[224px] sm:min-h-[236px] md:min-h-[304px] lg:min-h-[344px] xl:min-h-[376px] 2xl:min-h-[410px] flex items-center py-5 md:py-8">
+          <div className="w-full max-w-[82%] min-[375px]:max-w-[78%] sm:max-w-[68%] md:max-w-[54%] lg:max-w-[49%] text-left">
+            <h1 className="text-[22px] min-[375px]:text-2xl sm:text-[32px] md:text-4xl lg:text-[44px] xl:text-5xl font-bold text-white leading-[1.15] tracking-tight mb-2 sm:mb-3 md:mb-4 drop-shadow-[0_1px_2px_rgba(6,10,46,0.45)] md:drop-shadow-none">
+              Building Longer, Safer &amp;{' '}
+              <span className="text-[#7cc4ff]">Stronger Spaces.</span>
             </h1>
-            <p className="text-base sm:text-xl text-royal-200">
-              Learn about our journey, values, and commitment to delivering quality construction chemical solutions.
+            <p className="text-[13px] min-[375px]:text-sm sm:text-[15px] md:text-base lg:text-lg text-slate-100/95 md:text-slate-100/90 leading-snug sm:leading-relaxed max-w-lg font-normal">
+              Construction chemical solutions that add strength, durability and lasting value to every project.
             </p>
           </div>
         </div>
       </section>
 
       {/* Company Overview */}
-      <section className="py-12 sm:py-20 bg-white">
+      <section className="py-10 sm:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+          <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-16 items-center">
             {/* Content */}
             <div>
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-800 mb-4 sm:mb-6">
@@ -51,6 +66,8 @@ export default function AboutPage() {
               <img
                 src="/images/aboutpage-image.webp"
                 alt="Construction chemical solutions"
+                loading="lazy"
+                decoding="async"
                 className="rounded-2xl shadow-lg w-full h-auto max-h-[480px] object-cover"
               />
             </div>
@@ -59,42 +76,42 @@ export default function AboutPage() {
       </section>
 
       {/* Mission Vision Values */}
-      <section className="py-20 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-white rounded-xl p-8 border-t-4 border-royal-600 shadow-sm">
+      <section className="py-10 sm:py-16 lg:py-20 bg-slate-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="grid md:grid-cols-3 gap-5 sm:gap-8">
+            <div className="bg-white rounded-xl p-6 sm:p-8 border-t-4 border-royal-600 shadow-sm">
               <div className="w-14 h-14 bg-royal-100 rounded-xl flex items-center justify-center mb-6">
                 <svg className="w-7 h-7 text-royal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold text-slate-800 mb-4">Our Mission</h3>
-              <p className="text-slate-600 leading-relaxed">
+              <h3 className="text-xl font-bold text-slate-800 mb-3 sm:mb-4">Our Mission</h3>
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                 To provide reliable construction chemical solutions that support the evolving needs of the construction industry through quality products, technical understanding and dependable service.
               </p>
             </div>
 
-            <div className="bg-white rounded-xl p-8 border-t-4 border-royal-600 shadow-sm">
+            <div className="bg-white rounded-xl p-6 sm:p-8 border-t-4 border-royal-600 shadow-sm">
               <div className="w-14 h-14 bg-royal-100 rounded-xl flex items-center justify-center mb-6">
                 <svg className="w-7 h-7 text-royal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold text-slate-800 mb-4">Our Vision</h3>
-              <p className="text-slate-600 leading-relaxed">
+              <h3 className="text-xl font-bold text-slate-800 mb-3 sm:mb-4">Our Vision</h3>
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                 To become a trusted partner for builders, contractors and industries by delivering practical construction solutions that improve the strength and durability of modern infrastructure.
               </p>
             </div>
 
-            <div className="bg-white rounded-xl p-8 border-t-4 border-royal-600 shadow-sm">
+            <div className="bg-white rounded-xl p-6 sm:p-8 border-t-4 border-royal-600 shadow-sm">
               <div className="w-14 h-14 bg-royal-100 rounded-xl flex items-center justify-center mb-6">
                 <svg className="w-7 h-7 text-royal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4" />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold text-slate-800 mb-4">Our Values</h3>
-              <p className="text-slate-600 leading-relaxed">
+              <h3 className="text-xl font-bold text-slate-800 mb-3 sm:mb-4">Our Values</h3>
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                 Integrity, quality and commitment guide the way we work. We believe in building long term relationships with clients by delivering dependable products, honest guidance and consistent service.
               </p>
             </div>
@@ -103,35 +120,37 @@ export default function AboutPage() {
       </section>
 
       {/* Founder Section */}
-      <section className="py-20 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
+      <section className="py-10 sm:py-16 lg:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="grid lg:grid-cols-2 gap-7 sm:gap-10 lg:gap-16 items-center">
             {/* Founder Image */}
             <div>
               <img
                 src="/images/swaati_enterprises_founder_shailendra-patil.webp"
                 alt="Founder Mr. Shailendra Patil"
-                className="rounded-2xl shadow-xl w-full"
+                loading="lazy"
+                decoding="async"
+                className="rounded-2xl shadow-xl w-full max-w-md mx-auto lg:max-w-none"
               />
             </div>
 
             {/* Founder Content */}
             <div>
               <span className="text-royal-600 font-semibold text-sm uppercase">Founder</span>
-              <h2 className="text-3xl font-bold text-slate-800 mt-2 mb-6">
+              <h2 className="text-2xl sm:text-3xl font-bold text-slate-800 mt-2 mb-5 sm:mb-6">
                 Mr. Shailendra Patil
               </h2>
-              <p className="text-slate-600 leading-relaxed mb-4">
-                Mr. Shailendra Patil, Founder and CEO of Swaati Enterprises, brings more than three decades of experience in the construction chemicals industry. His career began with STP Ltd where he worked as Area Sales Manager from 1992 to 1998.
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
+                Mr. Shailendra Patil, Founder and CEO of Swaati Enterprises, brings 30+ years of industry experience in construction chemicals. His career began with STP Ltd where he worked as Area Sales Manager from 1992 to 1998.
               </p>
-              <p className="text-slate-600 leading-relaxed mb-4">
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
                 He later joined Sika India Pvt Ltd as Territory Manager for West India from 1999 to 2006. During this time he gained extensive experience in construction chemicals, technical applications and large infrastructure projects.
               </p>
-              <p className="text-slate-600 leading-relaxed mb-4">
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
                 In 2006 he founded Swaati Enterprises with a clear vision to provide reliable construction chemical solutions backed by strong technical expertise and service.
               </p>
-              <p className="text-slate-600 leading-relaxed">
-                Today the company serves more than 5000 clients and works with over 15 leading construction chemical brands. His experience, practical knowledge and commitment to quality continue to guide the growth of Swaati Enterprises.
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Today the company works with over 15 leading construction chemical brands. His experience, practical knowledge and commitment to quality continue to guide the growth of Swaati Enterprises.
               </p>
             </div>
           </div>
@@ -139,31 +158,31 @@ export default function AboutPage() {
       </section>
 
       {/* Highlights */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-slate-800 mb-4">Why We Stand Out</h2>
-            <p className="text-slate-600 max-w-2xl mx-auto">
+      <section className="py-10 sm:py-16 lg:py-20 bg-slate-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="text-center mb-8 sm:mb-14 lg:mb-16">
+            <h2 className="text-2xl sm:text-3xl font-bold text-slate-800 mb-3 sm:mb-4">Why We Stand Out</h2>
+            <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto">
               Our strengths lie in our experience, expertise, and commitment to excellence.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8">
             {/* Years of Experience */}
-            <div className="text-center p-6">
+            <div className="text-center p-4 sm:p-6">
               <div className="w-16 h-16 bg-royal-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
                 <svg className="w-8 h-8 text-royal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0" />
                 </svg>
               </div>
-              <h3 className="font-bold text-slate-800 mb-2">Years of Experience</h3>
+              <h3 className="font-bold text-slate-800 mb-2">20+ Years of Experience</h3>
               <p className="text-slate-600 text-sm">
-                More than 25 years of experience in the construction chemicals industry supporting diverse projects.
+                Founded in April 2006, Swaati Enterprises brings 20+ years of experience supporting diverse projects, guided by 30+ years of industry experience.
               </p>
             </div>
 
             {/* Vendor Network */}
-            <div className="text-center p-6">
+            <div className="text-center p-4 sm:p-6">
               <div className="w-16 h-16 bg-royal-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
                 <svg className="w-8 h-8 text-royal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
@@ -181,7 +200,7 @@ export default function AboutPage() {
             </div>
 
             {/* Technical Team */}
-            <div className="text-center p-6">
+            <div className="text-center p-4 sm:p-6">
               <div className="w-16 h-16 bg-royal-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
                 <svg className="w-8 h-8 text-royal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
@@ -199,7 +218,7 @@ export default function AboutPage() {
             </div>
 
             {/* Wide Service Reach */}
-            <div className="text-center p-6">
+            <div className="text-center p-4 sm:p-6">
               <div className="w-16 h-16 bg-royal-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
                 <svg className="w-8 h-8 text-royal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
@@ -220,19 +239,19 @@ export default function AboutPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-gradient-to-r from-royal-700 to-royal-900">
-        <div className="max-w-7xl mx-auto px-6 text-center">
-          <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4">
+      <section className="py-10 sm:py-16 bg-gradient-to-r from-royal-700 to-royal-900">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center">
+          <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-3 sm:mb-4">
             Ready to Work With Us
           </h2>
-          <p className="text-royal-200 mb-8 max-w-2xl mx-auto">
+          <p className="text-royal-200 text-sm sm:text-base mb-6 sm:mb-8 max-w-2xl mx-auto">
             Get in touch with our team to discuss your project requirements and explore the right construction chemical solutions.
           </p>
           <a
             href="https://wa.me/919371755337?text=Hello%20Swaati%20Enterprises%2C%20I%20would%20like%20to%20get%20a%20quote."
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-white text-royal-700 px-8 py-4 rounded-lg font-semibold hover:bg-royal-50 transition-all inline-block"
+            className="bg-white text-royal-700 px-8 py-3.5 sm:py-4 rounded-lg font-semibold hover:bg-royal-50 transition-all inline-block w-full sm:w-auto text-center"
           >
             Get a Quote
           </a>

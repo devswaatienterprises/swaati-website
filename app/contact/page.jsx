@@ -1,44 +1,64 @@
-import Link from 'next/link';
 import ContactForm from '@/components/ContactForm';
 
 export const metadata = {
   title: 'Contact Us - Swaati Enterprises',
   description:
     'Get in touch with Swaati Enterprises for certified construction chemicals, waterproofing solutions, technical site consultations, and material quotations in Pune and Western Maharashtra.',
+  alternates: {
+    canonical: '/contact/',
+  },
+  openGraph: {
+    title: 'Contact Us - Swaati Enterprises',
+    description:
+      'Get in touch with Swaati Enterprises for certified construction chemicals, waterproofing solutions, technical site consultations, and material quotations in Pune and Western Maharashtra.',
+    url: '/contact/',
+  },
 };
 
 export default function ContactPage() {
   return (
     <>
       {/* Contact Page Header */}
-      <section className="hero-gradient py-12 sm:py-20 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+      <section className="relative w-full overflow-hidden bg-[#e5f2fc] text-royal-900">
+        {/* Desktop & Tablet Full-Bleed Background */}
+        <div className="hidden md:block absolute inset-0 z-0 pointer-events-none">
+          <img
+            src="/images/SwaatiEnterprises_ContactPage_HeroBanner.webp"
+            alt="Construction structure and tower crane at sunrise"
+            className="w-full h-full object-cover object-right lg:object-center 2xl:object-[center_62%]"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#e5f2fc]/95 via-[#e5f2fc]/70 lg:via-[#e5f2fc]/25 to-transparent" />
         </div>
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative">
-          <div className="flex items-center gap-2 text-royal-300 text-sm mb-4">
-            <Link href="/" className="hover:text-white transition-colors">
-              Home
-            </Link>
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
-            </svg>
-            <span className="text-white">Contact</span>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 md:min-h-[292px] lg:min-h-[338px] xl:min-h-[370px] 2xl:min-h-[428px] flex items-center pt-7 pb-5 md:py-10">
+          <div className="w-full md:max-w-[50%] lg:max-w-[46%] text-left">
+            <span className="inline-block text-[11px] sm:text-xs font-semibold tracking-[0.18em] uppercase text-royal-600 mb-2.5 sm:mb-3">
+              LET&apos;S CONNECT
+            </span>
+            <h1 className="text-2xl sm:text-4xl lg:text-[44px] xl:text-5xl font-bold text-royal-900 leading-[1.15] tracking-tight mb-3 sm:mb-4">
+              Let&apos;s Build Something
+              <br />
+              <span className="text-royal-600">Stronger Together.</span>
+            </h1>
+            <p className="text-sm sm:text-base lg:text-lg text-slate-700 leading-relaxed max-w-lg font-normal">
+              Looking for the right construction chemical solution? Our team is here to help you find the right products and technical support for your project.
+            </p>
           </div>
+        </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3 sm:mb-4">
-            Get in Touch
-          </h1>
-
-          <p className="text-base sm:text-xl text-royal-200 max-w-3xl">
-            Have a project requirement or need technical assistance? Our team is ready to help you with the right construction chemical solutions.
-          </p>
+        {/* Mobile Banner Visual */}
+        <div className="md:hidden relative w-full aspect-[16/7] overflow-hidden">
+          <img
+            src="/images/SwaatiEnterprises_ContactPage_HeroBanner.webp"
+            alt="Construction structure and tower crane at sunrise"
+            className="w-full h-full object-cover object-[78%_center]"
+          />
+          <div className="absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-[#e5f2fc] to-transparent pointer-events-none" />
         </div>
       </section>
 
       {/* Main Contact Section */}
-      <section className="py-12 sm:py-20 bg-white min-h-screen">
+      <section className="py-8 sm:py-16 lg:py-20 bg-white min-h-screen">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="grid lg:grid-cols-3 gap-8 lg:gap-12">
             {/* Contact Info Sidebar */}
@@ -46,11 +66,11 @@ export default function ContactPage() {
               <span className="text-royal-600 font-semibold text-xs tracking-wider uppercase">
                 Get In Touch
               </span>
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-800 mt-1 mb-6">
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-800 mt-1 mb-5 sm:mb-6">
                 Direct Contact
               </h2>
 
-              <div className="space-y-6">
+              <div className="space-y-5 sm:space-y-6">
                 {/* Address */}
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 bg-royal-100 rounded-xl flex items-center justify-center flex-shrink-0">
@@ -65,7 +85,7 @@ export default function ContactPage() {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-slate-800 mb-1">Office Address</h4>
+                    <h3 className="font-semibold text-slate-800 mb-1">Office Address</h3>
                     <p className="text-slate-600 text-sm leading-relaxed">
                       Office No. 2, Building No. D,<br />
                       Shraddha Garden, Gawade Park,<br />
@@ -88,20 +108,15 @@ export default function ContactPage() {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-slate-800 mb-1">Call Us</h4>
+                    <h3 className="font-semibold text-slate-800 mb-1">Call Us</h3>
                     <p className="text-slate-600 text-sm">
-                      <a href="tel:+919370011133" className="hover:text-royal-600 transition-colors font-medium">
+                      <a href="tel:+919370011133" className="hover:text-royal-600 transition-colors font-medium inline-block py-0.5">
                         +91 93700 11133
                       </a>
                     </p>
                     <p className="text-slate-600 text-sm">
-                      <a href="tel:+918380017333" className="hover:text-royal-600 transition-colors font-medium">
-                        +91 83800 17333
-                      </a>
-                    </p>
-                    <p className="text-slate-600 text-sm">
-                      <a href="tel:+919130355119" className="hover:text-royal-600 transition-colors font-medium">
-                        +91 91303 55119
+                      <a href="tel:+919371755337" className="hover:text-royal-600 transition-colors font-medium inline-block py-0.5">
+                        +91 93717 55337
                       </a>
                     </p>
                   </div>
@@ -115,13 +130,13 @@ export default function ContactPage() {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-slate-800 mb-1">WhatsApp</h4>
+                    <h3 className="font-semibold text-slate-800 mb-1">WhatsApp</h3>
                     <p className="text-slate-600 text-sm">
                       <a
                         href="https://wa.me/919371755337?text=Hello%20Swaati%20Enterprises%2C%20I%20would%20like%20to%20consult%20about%20a%20project."
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-emerald-600 hover:text-emerald-700 font-semibold inline-flex items-center gap-1"
+                        className="text-emerald-600 hover:text-emerald-700 font-semibold inline-flex items-center gap-1 py-0.5"
                       >
                         <span>Chat on +91 93717 55337</span>
                         <span>→</span>
@@ -143,10 +158,10 @@ export default function ContactPage() {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-slate-800 mb-1">Email</h4>
+                    <h3 className="font-semibold text-slate-800 mb-1">Email</h3>
                     <p className="text-slate-600 text-sm">
-                      <a href="mailto:swaatienterprises@gmail.com" className="hover:text-royal-600 transition-colors font-medium">
-                        swaatienterprises@gmail.com
+                      <a href="mailto:info@swaatienterprises.com" className="hover:text-royal-600 transition-colors font-medium inline-block py-0.5">
+                        info@swaatienterprises.com
                       </a>
                     </p>
                   </div>
@@ -160,7 +175,7 @@ export default function ContactPage() {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-slate-800 mb-1">Business Hours</h4>
+                    <h3 className="font-semibold text-slate-800 mb-1">Business Hours</h3>
                     <p className="text-slate-600 text-sm">Monday – Saturday</p>
                     <p className="text-slate-500 text-xs">9:00 AM – 6:00 PM</p>
                   </div>
@@ -174,7 +189,7 @@ export default function ContactPage() {
                 <span className="text-royal-600 font-semibold text-xs tracking-wider uppercase">
                   Online Enquiry
                 </span>
-                <h2 className="text-2xl font-bold text-slate-800 mt-1 mb-2">
+                <h2 className="text-xl sm:text-2xl font-bold text-slate-800 mt-1 mb-2">
                   Send Project Requirement
                 </h2>
                 <p className="text-slate-500 text-sm mb-6 leading-relaxed">

@@ -5,6 +5,9 @@ import ProductCard from '@/components/ProductCard';
 
 export async function generateStaticParams() {
   const allCategories = getAllCategories();
+  if (allCategories.length === 0) {
+    return [{ category: '_empty' }];
+  }
   return allCategories.map((c) => ({
     category: c.slug,
   }));
@@ -21,6 +24,14 @@ export async function generateMetadata({ params }) {
   return {
     title: `${category.name} - Products | Swaati Enterprises`,
     description: `Explore ${category.productCount} certified products in ${category.name} from leading construction chemical brands at Swaati Enterprises.`,
+    alternates: {
+      canonical: `/products/${category.slug}/`,
+    },
+    openGraph: {
+      title: `${category.name} - Products | Swaati Enterprises`,
+      description: `Explore ${category.productCount} certified products in ${category.name} from leading construction chemical brands at Swaati Enterprises.`,
+      url: `/products/${category.slug}/`,
+    },
   };
 }
 
@@ -36,21 +47,21 @@ export default function CategoryProductsPage({ params }) {
   return (
     <>
       {/* Header */}
-      <section className="hero-gradient py-12 sm:py-20 relative overflow-hidden">
+      <section className="hero-gradient py-8 sm:py-16 lg:py-20 relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 relative">
           {/* Breadcrumbs */}
-          <div className="flex flex-wrap items-center gap-2 text-royal-300 text-sm mb-4">
-            <Link href="/" className="hover:text-white transition-colors">
+          <div className="flex flex-wrap items-center gap-2 text-royal-300 text-sm mb-3 sm:mb-4">
+            <Link href="/" className="hover:text-white transition-colors py-1">
               Home
             </Link>
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
             </svg>
-            <Link href="/products" className="hover:text-white transition-colors">
+            <Link href="/products" className="hover:text-white transition-colors py-1">
               Products
             </Link>
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -65,25 +76,25 @@ export default function CategoryProductsPage({ params }) {
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3 sm:mb-4">
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-white mb-2.5 sm:mb-4 leading-tight">
             {category.name}
           </h1>
 
-          <p className="text-base sm:text-xl text-royal-200 max-w-3xl">
+          <p className="text-sm sm:text-xl text-royal-200 max-w-3xl">
             Explore certified {category.name.toLowerCase()} solutions supplied and distributed across Pune &amp; Western Maharashtra.
           </p>
         </div>
       </section>
 
       {/* Category Products Listing */}
-      <section className="py-12 sm:py-16 bg-slate-50 min-h-screen">
+      <section className="py-8 sm:py-14 lg:py-16 bg-slate-50 min-h-screen">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           {/* Sub-header with Back Navigation */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 mb-8 pb-4 border-b border-slate-200">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 mb-6 sm:mb-8 pb-4 border-b border-slate-200">
             <div>
               <Link
                 href="/products"
-                className="text-royal-600 hover:text-royal-800 font-semibold inline-flex items-center gap-1.5 text-sm"
+                className="text-royal-600 hover:text-royal-800 font-semibold inline-flex items-center gap-1.5 text-sm py-1"
               >
                 <span>←</span>
                 <span>Back to All Categories</span>
@@ -112,7 +123,7 @@ export default function CategoryProductsPage({ params }) {
               </Link>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-16">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8 mb-10 sm:mb-16">
               {categoryProducts.map((product) => (
                 <ProductCard key={product.id} product={product} />
               ))}
@@ -120,17 +131,17 @@ export default function CategoryProductsPage({ params }) {
           )}
 
           {/* Bottom Back Navigation */}
-          <div className="pt-6 border-t border-slate-200 flex items-center justify-between">
+          <div className="pt-6 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
             <Link
               href="/products"
-              className="text-royal-600 hover:text-royal-800 font-semibold inline-flex items-center gap-1.5 text-sm"
+              className="text-royal-600 hover:text-royal-800 font-semibold inline-flex items-center gap-1.5 text-sm py-1.5"
             >
               <span>←</span>
               <span>Back to All Categories</span>
             </Link>
             <a
               href="#top"
-              className="text-slate-500 hover:text-slate-700 text-xs font-medium"
+              className="text-slate-500 hover:text-slate-700 text-xs font-medium py-1.5"
             >
               ↑ Back to top
             </a>
@@ -139,7 +150,7 @@ export default function CategoryProductsPage({ params }) {
       </section>
 
       {/* Technical Support CTA */}
-      <section className="py-12 sm:py-16 bg-white">
+      <section className="py-10 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="bg-gradient-to-r from-royal-700 to-royal-900 rounded-2xl p-6 sm:p-12 text-center">
             <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-3 sm:mb-4">

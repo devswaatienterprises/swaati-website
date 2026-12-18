@@ -21,6 +21,14 @@ export async function generateMetadata({ params }) {
   return {
     title: `${partner.name} - Authorised Distributor | Swaati Enterprises`,
     description: `Swaati Enterprises is an authorised distributor/channel partner for ${partner.name}. Browse certified products and technical solutions.`,
+    alternates: {
+      canonical: `/partners/${partner.slug}/`,
+    },
+    openGraph: {
+      title: `${partner.name} - Authorised Distributor | Swaati Enterprises`,
+      description: `Swaati Enterprises is an authorised distributor/channel partner for ${partner.name}. Browse certified products and technical solutions.`,
+      url: `/partners/${partner.slug}/`,
+    },
   };
 }
 
@@ -50,30 +58,30 @@ export default function PartnerDetailPage({ params }) {
   return (
     <>
       {/* Header */}
-      <section className="hero-gradient py-20 relative overflow-hidden">
+      <section className="hero-gradient py-8 sm:py-16 lg:py-20 relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 relative">
           {/* Breadcrumb */}
-          <div className="flex flex-wrap items-center gap-2 text-royal-300 text-sm mb-4">
-            <Link href="/" className="hover:text-white transition-colors">
+          <div className="flex flex-wrap items-center gap-2 text-royal-300 text-sm mb-3 sm:mb-4">
+            <Link href="/" className="hover:text-white transition-colors py-1">
               Home
             </Link>
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
             </svg>
-            <Link href="/partners" className="hover:text-white transition-colors">
+            <Link href="/partners" className="hover:text-white transition-colors py-1">
               Partners
             </Link>
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
             </svg>
-            <span className="text-white truncate max-w-[150px] sm:max-w-none">{partner.name}</span>
+            <span className="text-white truncate max-w-[160px] sm:max-w-none py-1">{partner.name}</span>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3 mb-3">
+          <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 mb-3">
             <span className="inline-flex items-center text-xs font-semibold px-3 py-1 rounded-full bg-white/20 text-white">
               Authorised Channel Partner
             </span>
@@ -82,16 +90,16 @@ export default function PartnerDetailPage({ params }) {
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">{partner.name}</h1>
-          <p className="text-base sm:text-xl text-royal-200 max-w-3xl">
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-white mb-2.5 sm:mb-4 leading-tight">{partner.name}</h1>
+          <p className="text-sm sm:text-xl text-royal-200 max-w-3xl leading-relaxed">
             Authorised distribution, technical material supply and engineering support for {partner.name} products.
           </p>
         </div>
       </section>
 
       {/* Main Content */}
-      <section className="py-12 sm:py-16 bg-slate-50 min-h-screen">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-8 sm:space-y-12">
+      <section className="py-8 sm:py-14 lg:py-16 bg-slate-50 min-h-screen">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-6 sm:space-y-10 lg:space-y-12">
           {/* Our Connection Section */}
           <div className="bg-white rounded-2xl p-4 sm:p-8 lg:p-10 border border-slate-200 shadow-sm">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-slate-100 mb-6">
@@ -116,13 +124,13 @@ export default function PartnerDetailPage({ params }) {
                   href={`https://wa.me/919371755337?text=${encodeURIComponent(`Hello Swaati Enterprises, I would like to get a quote for ${partner.name}.`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-primary text-white text-xs font-semibold px-5 py-2.5 rounded-lg shadow inline-flex items-center justify-center text-center"
+                  className="btn-primary text-white text-sm sm:text-xs font-semibold px-5 py-3 sm:py-2.5 rounded-lg shadow inline-flex items-center justify-center text-center w-full sm:w-auto"
                 >
                   Inquire for {partner.name}
                 </a>
                 <Link
                   href={`/products?company=${encodeURIComponent(partner.name)}`}
-                  className="btn-secondary text-royal-700 text-xs font-semibold px-5 py-2.5 rounded-lg text-center"
+                  className="btn-secondary text-royal-700 text-sm sm:text-xs font-semibold px-5 py-3 sm:py-2.5 rounded-lg inline-flex items-center justify-center text-center w-full sm:w-auto"
                 >
                   View in Catalogue
                 </Link>
@@ -151,7 +159,7 @@ export default function PartnerDetailPage({ params }) {
                   href={partner.documents.brochure.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-royal-50 hover:bg-royal-100 text-royal-700 font-semibold text-xs sm:text-sm border border-royal-200 transition-colors shadow-xs max-w-full"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:py-2.5 rounded-xl bg-royal-50 hover:bg-royal-100 text-royal-700 font-semibold text-sm border border-royal-200 transition-colors shadow-xs max-w-full"
                 >
                   <svg className="w-5 h-5 text-royal-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -165,7 +173,7 @@ export default function PartnerDetailPage({ params }) {
 
           {/* Products We Serve Section */}
           <div>
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-4 mb-6 sm:mb-8">
               <div>
                 <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold text-slate-800">
                   Products We Serve
@@ -205,13 +213,13 @@ export default function PartnerDetailPage({ params }) {
                       </h3>
                       <Link
                         href={`/products?category=${encodeURIComponent(catName)}&company=${encodeURIComponent(partner.name)}`}
-                        className="text-xs font-semibold text-royal-600 hover:text-royal-800 flex-shrink-0"
+                        className="text-xs font-semibold text-royal-600 hover:text-royal-800 flex-shrink-0 py-1"
                       >
                         Filter in catalogue →
                       </Link>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
                       {prods.map((product) => (
                         <ProductCard key={product.id} product={product} />
                       ))}
@@ -223,7 +231,7 @@ export default function PartnerDetailPage({ params }) {
           </div>
 
           {/* Bottom Navigation / CTA */}
-          <div className="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div className="bg-white rounded-2xl p-5 sm:p-8 border border-slate-200 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-5 sm:gap-6">
             <div>
               <h3 className="text-lg font-bold text-slate-800">
                 Need Bulk Pricing or Specifications for {partner.name}?
@@ -232,10 +240,10 @@ export default function PartnerDetailPage({ params }) {
                 Contact our technical sales team for quotations and on-site demonstrations.
               </p>
             </div>
-            <div className="flex gap-3">
+            <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto flex-shrink-0">
               <Link
                 href="/partners"
-                className="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-5 py-3 rounded-lg transition-colors"
+                className="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-5 py-3 rounded-lg transition-colors text-center whitespace-nowrap inline-flex items-center justify-center"
               >
                 ← All Partners
               </Link>
@@ -243,7 +251,7 @@ export default function PartnerDetailPage({ params }) {
                 href={`https://wa.me/919371755337?text=${encodeURIComponent(`Hello Swaati Enterprises, I would like to get a quote for ${partner.name}.`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-primary text-white text-xs font-semibold px-6 py-3 rounded-lg shadow inline-flex items-center"
+                className="btn-primary text-white text-xs font-semibold px-6 py-3 rounded-lg shadow inline-flex items-center justify-center text-center whitespace-nowrap"
               >
                 Request Quotation
               </a>
