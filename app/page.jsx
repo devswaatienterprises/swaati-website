@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import ProductSearch from '@/components/ProductSearch';
+import ProductFinderPill from '@/components/ProductFinderPill';
 import { getAllPartners } from '@/lib/productsData';
 
 export const metadata = {
@@ -305,66 +306,149 @@ export default function HomePage() {
 
       {/* Product Search & Quick Finder Section */}
       <section className="py-8 sm:py-12 bg-white relative z-20">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-8 lg:p-10 shadow-sm text-center">
-            <h2 className="text-xl min-[375px]:text-2xl lg:text-3xl font-bold text-slate-800 mb-2.5 sm:mb-3">
-              Find the Right Product
+        <div className="max-w-[960px] mx-auto px-4 sm:px-6">
+          <div className="bg-[#f5f6fc] border border-[#dfe3f4] rounded-2xl p-5 sm:p-8 lg:p-11 shadow-[0_4px_24px_-4px_rgba(30,42,143,0.06)] text-center">
+            <ProductFinderPill />
+
+            <h2 className="text-2xl min-[375px]:text-[26px] sm:text-3xl lg:text-[2.125rem] font-bold tracking-tight leading-tight text-slate-900 mb-2.5 sm:mb-3">
+              Find the <span className="text-royal-600">Right Product</span>
             </h2>
-            <p className="text-slate-600 text-sm sm:text-[1.05rem] max-w-[460px] mx-auto mb-5 sm:mb-6 leading-relaxed">
-              Search across 165+ construction chemicals, waterproofing solutions, grouts, and partner brands.
+            <p className="text-slate-600 text-sm sm:text-[1.02rem] max-w-[600px] mx-auto mb-6 sm:mb-7 leading-relaxed">
+              Search construction chemicals, waterproofing solutions, grouts and partner brands.
             </p>
 
             {/* Prominent Search Bar with Manufacturer & Category Filters */}
-            <div className="max-w-2xl mx-auto mb-4 text-left">
+            <div className="max-w-[744px] mx-auto sm:px-9 mb-5 sm:mb-6 text-left">
               <ProductSearch
-                placeholder="Search products..."
+                placeholder="Search by product name, brand or application..."
                 showFilters={true}
                 showDirectResults={true}
+                showSearchArrow={true}
               />
             </div>
 
-            {/* Quick Explore Tags & Direct Link */}
-            <div className="flex flex-wrap items-center justify-center gap-2 pt-2 sm:pt-3 text-xs">
-              <span className="w-full sm:w-auto text-slate-400 font-medium mb-0.5 sm:mb-0">Quick categories:</span>
+            {/* Quick Explore Tags */}
+            <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 pt-1 text-xs sm:text-[13px]">
+              <span className="w-full sm:w-auto text-slate-500 font-medium mb-0.5 sm:mb-0 sm:mr-0.5">Quick categories:</span>
               <Link
                 href="/products?category=Waterproofing"
-                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-2 rounded-lg border border-slate-200 font-medium transition-colors"
+                className="inline-flex items-center gap-1.5 sm:gap-2 whitespace-nowrap bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 sm:px-3.5 py-2 rounded-lg border border-[#dce0f2] hover:border-royal-300 shadow-[0_1px_2px_rgba(30,42,143,0.04)] font-medium transition-colors duration-200 motion-reduce:transition-none"
               >
-                Waterproofing
+                <svg
+                  width="16"
+                  height="16"
+                  className="w-4 h-4 text-royal-600 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="1.75"
+                    d="M12 3.2c0 0-6 6.4-6 10.6a6 6 0 0012 0C18 9.6 12 3.2 12 3.2z"
+                  />
+                  <path
+                    strokeLinecap="round"
+                    strokeWidth="1.6"
+                    d="M9.5 14.3a2.7 2.7 0 002.1 2.2"
+                  />
+                </svg>
+                <span>Waterproofing</span>
               </Link>
               <Link
                 href="/products?company=Penetron"
-                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-2 rounded-lg border border-slate-200 font-medium transition-colors"
+                className="inline-flex items-center gap-1.5 sm:gap-2 whitespace-nowrap bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 sm:px-3.5 py-2 rounded-lg border border-[#dce0f2] hover:border-royal-300 shadow-[0_1px_2px_rgba(30,42,143,0.04)] font-medium transition-colors duration-200 motion-reduce:transition-none"
               >
-                Penetron
+                <svg
+                  width="16"
+                  height="16"
+                  className="w-4 h-4 text-royal-600 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.75" d="M12 4L4 8.5l8 4.5 8-4.5L12 4z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.75" d="M4 12.5l8 4.5 8-4.5" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.75" d="M4 16.5l8 4.5 8-4.5" />
+                </svg>
+                <span>Penetron</span>
               </Link>
               <Link
                 href="/products?company=Fosroc"
-                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-2 rounded-lg border border-slate-200 font-medium transition-colors"
+                className="inline-flex items-center gap-1.5 sm:gap-2 whitespace-nowrap bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 sm:px-3.5 py-2 rounded-lg border border-[#dce0f2] hover:border-royal-300 shadow-[0_1px_2px_rgba(30,42,143,0.04)] font-medium transition-colors duration-200 motion-reduce:transition-none"
               >
-                Fosroc
+                <svg
+                  width="16"
+                  height="16"
+                  className="w-4 h-4 text-royal-600 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="1.75"
+                    d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"
+                  />
+                </svg>
+                <span>Fosroc</span>
               </Link>
               <Link
                 href="/products?category=Structural%20Repair"
-                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-2 rounded-lg border border-slate-200 font-medium transition-colors"
+                className="inline-flex items-center gap-1.5 sm:gap-2 whitespace-nowrap bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 sm:px-3.5 py-2 rounded-lg border border-[#dce0f2] hover:border-royal-300 shadow-[0_1px_2px_rgba(30,42,143,0.04)] font-medium transition-colors duration-200 motion-reduce:transition-none"
               >
-                Structural Repair
+                <svg
+                  width="16"
+                  height="16"
+                  className="w-4 h-4 text-royal-600 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="5" width="18" height="14" rx="1.5" strokeWidth="1.75" />
+                  <path strokeLinecap="round" strokeWidth="1.6" d="M3 9.7h18M3 14.3h18M9 5v4.7M15 5v4.7M12 9.7v4.6M9 14.3V19M15 14.3V19" />
+                </svg>
+                <span>Structural Repair</span>
               </Link>
               <Link
                 href="/products?category=Grouts"
-                className="bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 py-2 rounded-lg border border-slate-200 font-medium transition-colors"
+                className="inline-flex items-center gap-1.5 sm:gap-2 whitespace-nowrap bg-white hover:bg-royal-50 text-slate-700 hover:text-royal-700 px-3 sm:px-3.5 py-2 rounded-lg border border-[#dce0f2] hover:border-royal-300 shadow-[0_1px_2px_rgba(30,42,143,0.04)] font-medium transition-colors duration-200 motion-reduce:transition-none"
               >
-                Grouts
+                <svg
+                  width="16"
+                  height="16"
+                  className="w-4 h-4 text-royal-600 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <rect x="4" y="4" width="16" height="16" rx="2" strokeWidth="1.75" strokeDasharray="3.5 3" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8.5 8.5h.01M15.5 8.5h.01M8.5 15.5h.01M15.5 15.5h.01" />
+                </svg>
+                <span>Grouts</span>
               </Link>
             </div>
 
-            <div className="mt-6 pt-5 border-t border-slate-200/60 flex items-center justify-center">
+            <div className="mt-6 sm:mt-7 flex items-center justify-center">
               <Link
                 href="/products"
-                className="inline-flex items-center gap-2 text-royal-600 hover:text-royal-800 font-semibold text-sm py-2 transition-colors"
+                className="group inline-flex items-center justify-center gap-2 bg-royal-600 hover:bg-royal-700 text-white font-semibold text-sm sm:text-[15px] px-7 sm:px-8 py-3 sm:py-3.5 rounded-lg shadow-[0_4px_14px_rgba(30,42,143,0.22)] hover:shadow-[0_6px_18px_rgba(30,42,143,0.3)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 motion-reduce:transition-none motion-reduce:transform-none w-full sm:w-auto"
               >
                 <span>View Full Product Catalogue</span>
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg
+                  className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none motion-reduce:transform-none"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </Link>

@@ -21,6 +21,7 @@ export default function ProductSearch({
   showFilters = false,
   showDirectResults = true,
   onFilterChange,
+  showSearchArrow = false,
 }) {
   const [query, setQuery] = useState(initialQuery);
   const [selectedCompany, setSelectedCompany] = useState(initialCompany);
@@ -158,7 +159,30 @@ export default function ProductSearch({
       <div className="flex flex-col gap-3">
         {/* Search Input Box */}
         <div className="relative flex items-center w-full">
-          <div className="absolute left-4 pointer-events-none text-slate-400">
+          {showSearchArrow && (
+            <span
+              aria-hidden="true"
+              className="hidden sm:flex items-center justify-center absolute -left-8 top-1/2 -translate-y-1/2 text-royal-600 pointer-events-none select-none"
+            >
+              <svg
+                width="22"
+                height="22"
+                className="w-[22px] h-[22px]"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth="1.9"
+                  d="M4 12h15m0 0l-4.5-4.5M19 12l-4.5 4.5"
+                />
+              </svg>
+            </span>
+          )}
+
+          <div className="absolute left-4 pointer-events-none text-slate-600">
             <svg width="20" height="20" className="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path
                 strokeLinecap="round"
@@ -189,7 +213,7 @@ export default function ProductSearch({
             aria-expanded={showDirectResults && isOpen}
             aria-controls={showDirectResults ? 'product-search-listbox' : undefined}
             autoFocus={autoFocus}
-            className="w-full pl-12 pr-12 py-3.5 bg-white border-2 border-slate-200 rounded-xl text-slate-800 placeholder-slate-400 focus:border-royal-600 focus:ring-2 focus:ring-royal-100 text-base shadow-sm transition-all"
+            className="w-full pl-12 pr-12 py-3.5 bg-white border-[1.5px] border-[#c8cfe8] hover:border-[#aeb8de] rounded-xl text-slate-800 placeholder-slate-400 focus:border-royal-600 focus:ring-2 focus:ring-royal-100 text-base shadow-[0_2px_10px_rgba(30,42,143,0.06)] transition-[border-color,box-shadow] duration-200 motion-reduce:transition-none"
           />
 
           {query && (
@@ -213,12 +237,12 @@ export default function ProductSearch({
         {showFilters && (
           <div className="flex flex-col sm:flex-row items-center gap-3 w-full">
             {/* Manufacturer Dropdown */}
-            <div className="w-full sm:w-1/2">
+            <div className="relative w-full sm:w-1/2">
               <select
                 aria-label="Filter by manufacturer"
                 value={selectedCompany}
                 onChange={(e) => setSelectedCompany(e.target.value)}
-                className="w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:border-royal-600 focus:ring-1 focus:ring-royal-600 shadow-sm transition-all cursor-pointer"
+                className="w-full appearance-none bg-white border border-[#dce0f2] hover:border-[#b8c1e4] rounded-xl pl-4 pr-10 py-2.5 text-sm text-slate-800 focus:border-royal-600 focus:ring-1 focus:ring-royal-600 shadow-[0_1px_4px_rgba(30,42,143,0.04)] transition-[border-color,box-shadow] duration-200 motion-reduce:transition-none cursor-pointer"
               >
                 <option value="">All Manufacturers</option>
                 {companies.map((comp) => (
@@ -227,15 +251,26 @@ export default function ProductSearch({
                   </option>
                 ))}
               </select>
+              <svg
+                width="16"
+                height="16"
+                className="w-4 h-4 text-slate-600 pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
+              </svg>
             </div>
 
             {/* Category Dropdown */}
-            <div className="w-full sm:w-1/2">
+            <div className="relative w-full sm:w-1/2">
               <select
                 aria-label="Filter by category"
                 value={selectedCategory}
                 onChange={(e) => setSelectedCategory(e.target.value)}
-                className="w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:border-royal-600 focus:ring-1 focus:ring-royal-600 shadow-sm transition-all cursor-pointer"
+                className="w-full appearance-none bg-white border border-[#dce0f2] hover:border-[#b8c1e4] rounded-xl pl-4 pr-10 py-2.5 text-sm text-slate-800 focus:border-royal-600 focus:ring-1 focus:ring-royal-600 shadow-[0_1px_4px_rgba(30,42,143,0.04)] transition-[border-color,box-shadow] duration-200 motion-reduce:transition-none cursor-pointer"
               >
                 <option value="">All Categories</option>
                 {categories.map((cat) => (
@@ -244,6 +279,17 @@ export default function ProductSearch({
                   </option>
                 ))}
               </select>
+              <svg
+                width="16"
+                height="16"
+                className="w-4 h-4 text-slate-600 pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
+              </svg>
             </div>
 
             {/* Reset / Clear Button if filters active */}
