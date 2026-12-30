@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getAllPartners, getPartnerBySlug, getProductsByPartner } from '@/lib/productsData';
+import { getAllPartners, getPartnerBySlug, getProductsByPartner, sortProductsByDisplayRules } from '@/lib/productsData';
 import ProductCard from '@/components/ProductCard';
 
 export async function generateStaticParams() {
@@ -51,9 +51,9 @@ export default function PartnerDetailPage({ params }) {
     }
     productsByCategoryMap.get(cat).push(product);
   });
-  const categoryGroups = Array.from(productsByCategoryMap.entries()).sort((a, b) =>
-    a[0].localeCompare(b[0])
-  );
+  const categoryGroups = Array.from(productsByCategoryMap.entries())
+    .map(([cat, prods]) => [cat, sortProductsByDisplayRules(prods)])
+    .sort((a, b) => a[0].localeCompare(b[0]));
 
   return (
     <>

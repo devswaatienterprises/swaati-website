@@ -186,8 +186,8 @@
       "name": "Cico Crackseal Paste",
       "company": "Cico",
       "companySlug": "cico",
-      "category": "Structural Repair",
-      "categorySlug": "structural-repair",
+      "category": "Waterproofing",
+      "categorySlug": "waterproofing",
       "type": "Crack Repair",
       "subcategory": "Crack-filling paste designed for repairing cracks in plaster surfaces.",
       "documents": {
@@ -423,7 +423,7 @@
       "category": "Waterproofing",
       "categorySlug": "waterproofing",
       "type": "Joint Waterproofing Tapes",
-      "subcategory": "Sealing and waterproofing tape designed for HDPE membrane joints.",
+      "subcategory": "Double side Sealing and waterproofing tape designed for HDPE membrane joints.",
       "documents": {
         "datasheet": {
           "title": "Technical Datasheet (TDS)",
@@ -1053,7 +1053,7 @@
       "category": "Waterproofing",
       "categorySlug": "waterproofing",
       "type": "Waterproofing Systems",
-      "subcategory": "Two-component cementitious coating system designed to provide waterproof protection.",
+      "subcategory": "Two-component cementitious coating system designed to use in portable watertank, reservoirs and culverts.",
       "documents": {
         "datasheet": {
           "title": "Technical Datasheet (TDS)",
@@ -1233,7 +1233,7 @@
       "category": "Waterproofing",
       "categorySlug": "waterproofing",
       "type": "Liquid-Applied Waterproofing",
-      "subcategory": "Polyurethane-based waterproofing system designed to provide seamless surface protection.",
+      "subcategory": "Single Component Polyurethane-based waterproofing system designed to provide seamless surface protection.",
       "documents": {
         "datasheet": {
           "title": "Technical Datasheet (TDS)",
@@ -1334,7 +1334,7 @@
       "category": "Waterproofing",
       "categorySlug": "waterproofing",
       "type": "Joint Waterproofing Tapes",
-      "subcategory": "Self-adhesive waterproofing tape designed for sealing joints and connections.",
+      "subcategory": "Self-adhesive Butyl waterproofing tape designed for sealing joints and connections.",
       "documents": {
         "datasheet": {
           "title": "Technical Datasheet (TDS)",
@@ -1352,7 +1352,7 @@
       "category": "Waterproofing",
       "categorySlug": "waterproofing",
       "type": "Joint Waterproofing Tapes",
-      "subcategory": "Self-adhesive waterproofing tape designed for sealing joints and connections.",
+      "subcategory": "Self-adhesive geo-textile top waterproofing tape designed for sealing joints and connections.",
       "documents": {
         "datasheet": {
           "title": "Technical Datasheet (TDS)",
@@ -1835,8 +1835,8 @@
       "name": "MYK Arment Krackfill W Powder (20 Nos. per Pack)",
       "company": "MYK Arment",
       "companySlug": "myk-arment",
-      "category": "Structural Repair",
-      "categorySlug": "structural-repair",
+      "category": "Waterproofing",
+      "categorySlug": "waterproofing",
       "type": "Plaster Crack Repairs",
       "subcategory": "White-based crack filler powder designed for repairing cracks in plaster surfaces.",
       "documents": {
@@ -1853,8 +1853,8 @@
       "name": "MYK Arment Krackfill G Powder (20 Nos. per Pack)",
       "company": "MYK Arment",
       "companySlug": "myk-arment",
-      "category": "Structural Repair",
-      "categorySlug": "structural-repair",
+      "category": "Waterproofing",
+      "categorySlug": "waterproofing",
       "type": "Plaster Crack Repairs",
       "subcategory": "Grey-based crack filler powder designed for repairing cracks in plaster surfaces.",
       "documents": {
@@ -2347,8 +2347,8 @@
       "name": "Penetron Penecrete Mortar",
       "company": "Penetron",
       "companySlug": "penetron",
-      "category": "Structural Repair",
-      "categorySlug": "structural-repair",
+      "category": "Waterproofing",
+      "categorySlug": "waterproofing",
       "type": "Repair Mortars & Microconcrete",
       "subcategory": "Repair mortar designed for restoring damaged concrete surfaces.",
       "documents": {
@@ -2728,7 +2728,7 @@
       "category": "Waterproofing",
       "categorySlug": "waterproofing",
       "type": "Bituminous Waterproofing",
-      "subcategory": "Styrene-butadiene-styrene (SBS)-modified bituminous waterproofing membrane available in 1.5 mm thickness.",
+      "subcategory": "Styrene-butadiene-styrene (SBS)-modified self adhesive bituminous waterproofing membrane available in 1.5 mm thickness.",
       "documents": {
         "datasheet": {
           "title": "Technical Datasheet (TDS)",
@@ -2761,8 +2761,8 @@
       "name": "Sunanda Polyfill AR",
       "company": "Sunanda",
       "companySlug": "sunanda",
-      "category": "Structural Repair",
-      "categorySlug": "structural-repair",
+      "category": "Waterproofing",
+      "categorySlug": "waterproofing",
       "type": "Crack Repair",
       "subcategory": "Crack-filling paste with auto-suction properties, designed for crack repair applications.",
       "documents": {
@@ -2984,7 +2984,6 @@
       "description": "Total concrete protection with crystalline waterproofing and permeability-reducing admixtures.",
       "categories": [
         "Concrete Admixtures",
-        "Structural Repair",
         "Waterproofing"
       ],
       "productCount": 6,

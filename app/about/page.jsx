@@ -141,16 +141,16 @@ export default function AboutPage() {
                 Mr. Shailendra Patil
               </h2>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
-                Mr. Shailendra Patil, Founder and CEO of Swaati Enterprises, brings 30+ years of industry experience in construction chemicals. His career began with STP Ltd where he worked as Area Sales Manager from 1992 to 1998.
+                Mr. Shailendra Patil, Founder and CEO of Swaati Enterprises, brings more than three decades of experience in the construction chemicals industry. His career began with STP Ltd where he worked as Area Sales Manager from 1992 to 1998.
               </p>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
-                He later joined Sika India Pvt Ltd as Territory Manager for West India from 1999 to 2006. During this time he gained extensive experience in construction chemicals, technical applications and large infrastructure projects.
+                He later joined Sika India Pvt Ltd as Senior Area Sales Manager for Maharashtra from 1999 to 2006. During this time he gained extensive experience in construction chemicals, technical applications and large infrastructure projects.
               </p>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
                 In 2006 he founded Swaati Enterprises with a clear vision to provide reliable construction chemical solutions backed by strong technical expertise and service.
               </p>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                Today the company works with over 15 leading construction chemical brands. His experience, practical knowledge and commitment to quality continue to guide the growth of Swaati Enterprises.
+                Today the company serves more than 5000 clients and works with over 15 leading construction chemical brands. His experience, practical knowledge and commitment to quality continue to guide the growth of Swaati Enterprises.
               </p>
             </div>
           </div>

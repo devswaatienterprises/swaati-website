@@ -4,6 +4,7 @@ import React, { useState, useMemo, useEffect, useRef, Suspense } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import ProductCard from './ProductCard';
+import { matchesManufacturer, sortProductsByDisplayRules } from '@/lib/productsData';
 
 function SearchParamsSync({ onSync }) {
   const searchParams = useSearchParams();
@@ -40,16 +41,6 @@ export default function ProductsCatalogueClient({ initialProducts, initialPartne
     );
   }, [initialProducts]);
 
-  const partnerSlugByName = useMemo(() => {
-    const map = new Map();
-    initialPartners.forEach((part) => {
-      if (part.name && part.slug) {
-        map.set(part.name.toLowerCase(), part.slug.toLowerCase());
-      }
-    });
-    return map;
-  }, [initialPartners]);
-
   const categoryOptions = useMemo(() => {
     return initialCategories.map((c) => c.name).sort((a, b) => a.localeCompare(b));
   }, [initialCategories]);
@@ -65,17 +56,10 @@ export default function ProductsCatalogueClient({ initialProducts, initialPartne
       return [];
     }
 
-    return initialProducts.filter((p) => {
+    const matched = initialProducts.filter((p) => {
       // Manufacturer filter
-      if (comp) {
-        const mappedPartnerSlug = partnerSlugByName.get(comp);
-        if (
-          p.company.toLowerCase() !== comp &&
-          p.companySlug.toLowerCase() !== comp &&
-          (!mappedPartnerSlug || p.companySlug.toLowerCase() !== mappedPartnerSlug)
-        ) {
-          return false;
-        }
+      if (comp && !matchesManufacturer(p, comp)) {
+        return false;
       }
 
       // Category filter
@@ -96,7 +80,9 @@ export default function ProductsCatalogueClient({ initialProducts, initialPartne
 
       return true;
     });
-  }, [initialProducts, searchQuery, selectedCompany, selectedCategory, partnerSlugByName]);
+
+    return sortProductsByDisplayRules(matched);
+  }, [initialProducts, searchQuery, selectedCompany, selectedCategory]);
 
   const hasActiveFilters = Boolean(searchQuery.trim() || selectedCompany || selectedCategory);
 

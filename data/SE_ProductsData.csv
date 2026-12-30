@@ -9,7 +9,7 @@ Alfashield Mr. Drybond,No,Alfashield Polymers,Waterproofing,Universal premium pr
 Alfashield Heat Guard,Yes,Alfashield Polymers,Waterproofing,Heat-reflective cool roof system designed to reduce heat absorption on roof surfaces.,Protective Coatings
 Cico NSPGC,Yes,Cico,Grouts,"A non-shrink grout admixture supplied in 250 g packs, with 20 packs per unit.",Cementitious Grouts
 Cico Polygrout,Yes,Cico,Injection Systems,Single-component polyurethane (PU) injection system designed for injection applications.,PU Foam Injection
-Cico Crackseal Paste,Yes,Cico,Structural Repair,Crack-filling paste designed for repairing cracks in plaster surfaces.,Crack Repair
+Cico Crackseal Paste,Yes,Cico,Waterproofing,Crack-filling paste designed for repairing cracks in plaster surfaces.,Crack Repair
 Cico Bond EPO,Yes,Cico,Structural Repair,Epoxy-based bonding agent designed for structural repair applications.,Bonding Agents
 Cico Microncrete,Yes,Cico,Structural Repair,Microconcrete product used for structural repair applications.,Repair Mortars & Microconcrete
 Cico Tapecrete P151,Yes,Cico,Waterproofing,Single-component polymer-based waterproofing system.,Waterproofing Systems
@@ -22,7 +22,7 @@ Constro-Link Ease Koolcoat,Yes,Constro-Link Ease Series,Protective Coatings,Heat
 Dr. Fixit Polyplus CP admix,Yes,Dr. Fixit,Concrete Admixtures,Crystalline concrete admixture designed to provide integral waterproofing and protect concrete against water penetration.,Crystalline Waterproofing
 Dr. Fixit Dampguard Classic,Yes,Dr. Fixit,Protective Coatings,Food-grade epoxy coating designed for water tank protection.,Epoxy Coatings
 Dr. Fixit Pidicrete URP,Yes,Dr. Fixit,Structural Repair,Acrylic polymer latex that functions as a bonding agent and waterproofing copolymer.,Bonding Agents and Waterproofing
-Dr. Fixit Prebond DS Tape,Yes,Dr. Fixit,Waterproofing,Sealing and waterproofing tape designed for HDPE membrane joints.,Joint Waterproofing Tapes
+Dr. Fixit Prebond DS Tape,Yes,Dr. Fixit,Waterproofing,Double side Sealing and waterproofing tape designed for HDPE membrane joints.,Joint Waterproofing Tapes
 Dr. Fixit Primeseal,Yes,Dr. Fixit,Waterproofing,Primer designed for application before the Dr. Fixit Newcoat system.,Primer for Liquid-Applied Systems
 Dr. Fixit Cipoxy 16D,Yes,Dr. Fixit,Waterproofing,Epoxy primer designed for use with Dr. Fixit Flexi PU 270 I.,Primer
 Dr. Fixit Pidifin 2K,Yes,Dr. Fixit,Waterproofing,Two-component cementitious coating system designed for waterproofing applications.,Cementitious Coating Waterproofing
@@ -57,7 +57,7 @@ Fosroc Reebaklens,Yes,Fosroc,Structural Repair,Concrete and surface cleaner desi
 Fosroc Reebaklens RR,Yes,Fosroc,Structural Repair,Rust remover and surface treatment designed for application on metal surfaces.,Rust Remover
 Fosroc Brushbond RFX,Yes,Fosroc,Waterproofing,Two-component cementitious coating system designed for waterproofing applications.,Waterproofing Systems
 Fosroc Brushbond Ultraflex,Yes,Fosroc,Waterproofing,"Highly flexible, two-component cementitious coating system designed for waterproofing applications.",Waterproofing Systems
-Fosroc Nitocote CM210,Yes,Fosroc,Waterproofing,Two-component cementitious coating system designed to provide waterproof protection.,Waterproofing Systems
+Fosroc Nitocote CM210,Yes,Fosroc,Waterproofing,"Two-component cementitious coating system designed to use in portable watertank, reservoirs and culverts.",Waterproofing Systems
 Fosroc Hydroproof Xtra,Yes,Fosroc,Waterproofing,Acrylic copolymer-based product designed for waterproofing applications.,Acrylic Copolymer
 Maris Mariseal 250,Yes,Saint Gobin Maris Polymers,Waterproofing,UV-stable polyurethane (PU) waterproofing membrane designed to provide seamless surface protection.,Liquid-Applied Waterproofing
 Maris Mariseal 275,Yes,Saint Gobin Maris Polymers,Waterproofing,Polyurethane (PU) waterproofing membrane designed to provide seamless waterproof protection.,Liquid-Applied Waterproofing
@@ -67,14 +67,14 @@ Kemper Kempertec EP Primer,Yes,Kemper,Waterproofing,Two-component epoxy primer d
 Kemper Kemco Pox 2K Primer,Yes,Kemper,Waterproofing,Two-component epoxy primer designed for use with the Kemperol 1K waterproofing system.,Epoxy Primers
 Kemper Kemperol V210 M System,Yes,Kemper,Waterproofing,Polyester resin-based waterproofing system designed to provide seamless surface protection.,Liquid-Applied Waterproofing
 Kemper Kemperol 022,Yes,Kemper,Waterproofing,Epoxy resin-based waterproofing system designed for waterproofing wet areas.,Liquid-Applied Waterproofing
-Kemper Kemperol 1K,Yes,Kemper,Waterproofing,Polyurethane-based waterproofing system designed to provide seamless surface protection.,Liquid-Applied Waterproofing
+Kemper Kemperol 1K,Yes,Kemper,Waterproofing,Single Component Polyurethane-based waterproofing system designed to provide seamless surface protection.,Liquid-Applied Waterproofing
 Kemper Fleece 165,Yes,Kemper,Waterproofing,165 GSM reinforcement fleece designed for use with the Kemperol V210 waterproofing system.,Reinforcement Fleece
 Kemper Fleece 120,Yes,Kemper,Waterproofing,Reinforcement fleece designed for use with the Kemperol 1K waterproofing system.,Reinforcement Fleece
 Quartz Sand (400–800 Micron),No,Others,Waterproofing,Quartz sand used as an aggregate in waterproofing systems and coving applications.,Resin System Aggregates
 Mapei Kerapoxy,Yes,Mapei,Grouts,Two-component epoxy grout designed for filling tile joints.,Epoxy Tile Grouts
 Kwickseal AT Tape,Yes,Kwickfix Industries Pvt. Ltd.,Waterproofing,Self-adhesive waterproofing tape designed for sealing joints and connections.,Joint Waterproofing Tapes
-Kwickseal BT Tape,Yes,Kwickfix Industries Pvt. Ltd.,Waterproofing,Self-adhesive waterproofing tape designed for sealing joints and connections.,Joint Waterproofing Tapes
-Kwickseal GT Tape,Yes,Kwickfix Industries Pvt. Ltd.,Waterproofing,Self-adhesive waterproofing tape designed for sealing joints and connections.,Joint Waterproofing Tapes
+Kwickseal BT Tape,Yes,Kwickfix Industries Pvt. Ltd.,Waterproofing,Self-adhesive Butyl waterproofing tape designed for sealing joints and connections.,Joint Waterproofing Tapes
+Kwickseal GT Tape,Yes,Kwickfix Industries Pvt. Ltd.,Waterproofing,Self-adhesive geo-textile top waterproofing tape designed for sealing joints and connections.,Joint Waterproofing Tapes
 Kwickfelt PP,Yes,Kwickfix Industries Pvt. Ltd.,Waterproofing,Polypropylene (PP) membrane designed for waterproofing applications.,Polypropylene Waterproofing Membrane
 Inject 2300 Top,Yes,MC Bauchemie,Injection Systems,Two-component flexible gel polyurethane injection resin designed for waterproofing applications.,Injection Resins & Grouts
 Inject 2700 L,Yes,MC Bauchemie,Injection Systems,Two-component hard gel polyurethane injection resin designed for waterproofing applications.,Injection Resins & Grouts
@@ -101,8 +101,8 @@ MYK Arment Inject 2,Yes,MYK Arment,Injection Systems,Polyurethane-based injectio
 MYK Arment Armix Ezyrelease,Yes,MYK Arment,Shuttering Oil & Curing Compounds,Form release agent designed to facilitate easy removal of shuttering from concrete surfaces.,Form Release Agents
 MYK Arment Latex 45,Yes,MYK Arment,Structural Repair,Polymer-based latex bonding agent designed for structural repair applications.,Bonding Agents
 MYK Arment Microconcrete,Yes,MYK Arment,Structural Repair,Microconcrete repair mortar designed for structural concrete restoration.,Repair Mortars & Microconcrete
-MYK Arment Krackfill W Powder (20 Nos. per Pack),Yes,MYK Arment,Structural Repair,White-based crack filler powder designed for repairing cracks in plaster surfaces.,Plaster Crack Repairs
-MYK Arment Krackfill G Powder (20 Nos. per Pack),Yes,MYK Arment,Structural Repair,Grey-based crack filler powder designed for repairing cracks in plaster surfaces.,Plaster Crack Repairs
+MYK Arment Krackfill W Powder (20 Nos. per Pack),Yes,MYK Arment,Waterproofing,White-based crack filler powder designed for repairing cracks in plaster surfaces.,Plaster Crack Repairs
+MYK Arment Krackfill G Powder (20 Nos. per Pack),Yes,MYK Arment,Waterproofing,Grey-based crack filler powder designed for repairing cracks in plaster surfaces.,Plaster Crack Repairs
 MYK Arment Hack Aid P,Yes,MYK Arment,Structural Repair,Hack-free bonding agent designed to improve adhesion between construction surfaces.,Bonding Agents
 MYK Arment Wondercoat,Yes,MYK Arment,Waterproofing,Protective coating designed to provide wall waterproofing and anti-carbonation protection.,Protective & Industrial Coatings
 MYK Arment Rightcoat,Yes,MYK Arment,Waterproofing,Acrylic-based waterproofing coating designed for application on roofs.,Waterproofing Systems
@@ -138,7 +138,7 @@ PU Machine Pressure Gauge (Without Fitting),No,Others,Grouting Equipment & Acces
 Backer Rods,No,Others,Joint Sealants & Accessories,"Joint filler backer rods available in 6, 10, 12, 14, 20, 25, 30, 50 and 60 mm sizes for joint-filling applications.",Joint Fillers
 Dimple Sheet (46 Sq. M. Roll),No,Others,Waterproofing,"HDPE dimple sheet supplied in 46 sq. m. rolls, designed to protect SBS membranes and waterproofing treatments.",Dimpled Drainage Sheets
 Penetron Admix,Yes,Penetron,Concrete Admixtures,Integral crystalline waterproofing admixture designed to protect concrete against water penetration.,Crystalline Waterproofing
-Penetron Penecrete Mortar,Yes,Penetron,Structural Repair,Repair mortar designed for restoring damaged concrete surfaces.,Repair Mortars & Microconcrete
+Penetron Penecrete Mortar,Yes,Penetron,Waterproofing,Repair mortar designed for restoring damaged concrete surfaces.,Repair Mortars & Microconcrete
 Penetron Slurry Coating,Yes,Penetron,Waterproofing,Crystalline slurry coating designed to provide waterproof protection to concrete surfaces.,Crystalline Waterproofing
 Penetron Plus,Yes,Penetron,Waterproofing,Dry-shake crystalline waterproofing system designed for application on concrete surfaces.,Crystalline Waterproofing
 Penetron Penebar SW45,Yes,Penetron,Waterproofing,Bentonite-based hydrophilic waterbar designed to seal construction joints against water penetration.,Waterstops
@@ -159,8 +159,8 @@ STP Shalipoxy CTE 303,Yes,STP Ltd,Protective Coatings,Coal tar-based epoxy coati
 STP Shalikote T10,Yes,STP Ltd,Waterproofing,Water-based primer designed for application before installing Super Thermolay APP membranes.,Primer for Waterproofing Systems
 STP Shalitex Primer,Yes,STP Ltd,Waterproofing,Oil-based primer designed for application before installing Super Thermolay APP membranes.,Primer for Waterproofing Systems
 STP Superthermolay APP Membrane,Yes,STP Ltd,Waterproofing,Atactic polypropylene (APP)-modified bituminous waterproofing membrane available in 3 mm and 4 mm thicknesses.,APP Modified Membrane
-STP Supertene,Yes,STP Ltd,Waterproofing,Styrene-butadiene-styrene (SBS)-modified bituminous waterproofing membrane available in 1.5 mm thickness.,Bituminous Waterproofing
+STP Supertene,Yes,STP Ltd,Waterproofing,Styrene-butadiene-styrene (SBS)-modified self adhesive bituminous waterproofing membrane available in 1.5 mm thickness.,Bituminous Waterproofing
 Sunanda Hack Aid Plast,Yes,Sunanda,Structural Repair,Hack-free bonding agent designed to improve adhesion between construction surfaces.,Bonding Agents
-Sunanda Polyfill AR,Yes,Sunanda,Structural Repair,"Crack-filling paste with auto-suction properties, designed for crack repair applications.",Crack Repair
+Sunanda Polyfill AR,Yes,Sunanda,Waterproofing,"Crack-filling paste with auto-suction properties, designed for crack repair applications.",Crack Repair
 Sunanda Polyalk WP,Yes,Sunanda,Waterproofing,"Premium, single-component acrylic-based waterproofing system designed to provide surface protection.",Cementitious / Coating Waterproofing
 Sunanda Polyalk EP,Yes,Sunanda,Waterproofing,Single-component acrylic-based waterproofing system designed to provide surface protection.,Cementitious / Coating Waterproofing
